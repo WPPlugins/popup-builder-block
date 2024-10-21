@@ -44,6 +44,9 @@
       "type": "string",
       "default": "fadeIn"
     },
+    "customSelector": {
+      "type": "string"
+    },
     "openTrigger": {
       "type": "string",
       "default": "none"
@@ -62,6 +65,13 @@
     },
     "onDateValue": {
       "type": "string"
+    },
+    "offDateValue": {
+      "type": "string"
+    },
+    "scheduleDateTime": {
+      "type": "boolean",
+      "default": false
     },
     "animationDuration": {
       "type": "number",

@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Plugin URI: https://wpmet.com/plugin/gutenkit/
  * Author: Wpmet
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author URI: https://wpmet.com/
  * License: GPL-3.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ final class PopupBuilderBlock {
 	 *
 	 * @var string
 	 */
-	const VERSION = '1.0.0';
+	const VERSION = '1.0.2';
 
 	/**
 	 * \Gutenkit class constructor.
@@ -247,7 +247,7 @@ final class PopupBuilderBlock {
 				?>
 				<div class="notice notice-warning is-dismissible">
 					<div>
-						<p><?php esc_html_e('Popup Builder Block requires GutenKit Blocks, which is currently NOT RUNNING..', 'popup-builder-block'); ?>
+						<p><?php esc_html_e('Poup Builder Block requires GutenKit Blocks, which is currently NOT RUNNING..', 'popup-builder-block'); ?>
 						<p>
 							<a href="<?php echo esc_url(wp_nonce_url('plugins.php?action=activate&amp;plugin=' . $plugin_file_path, 'activate-plugin_' . $plugin_file_path)); ?>"
 								class="button button-primary">

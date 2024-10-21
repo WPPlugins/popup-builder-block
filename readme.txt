@@ -1,10 +1,10 @@
 === Popup Builder Block ===
-Contributors: xpeedstudio
+Contributors: xpeedstudio, Ataurr, emranio
 Tags: popup, popup builder, popup maker, modal, exit popup
 Requires at least: 6.1
-Tested up to: 6.6
+Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -44,6 +44,18 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 
 
 == Changelog ==
+= Popup Builder Block: 1.0.2 =
+* Added: Advanced rules for schedule date and time
+* Fixed: Custom selector click event
+* Improved: Asset loading of popup
 
-= 1.0.0 =
+= Popup Builder Block: 1.0.1 =
+* Improved: Popup builder block
+
+= Popup Builder Block: 1.0.0 =
 * Inital Release
+
+= 1.0.2 =
+* Added: Advanced rules for Schedule date & Time
+* Improved: Asset loading of popup
+* Fixed: Custom selector click event

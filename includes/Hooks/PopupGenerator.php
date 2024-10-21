@@ -20,7 +20,6 @@ class PopupGenerator {
 		add_action('admin_enqueue_scripts', [$this, 'enqueue_admin_scripts']);
 		add_action('enqueue_block_editor_assets', array( $this, 'block_editor_assets'));
 		add_action( 'enqueue_block_assets', array( $this, 'blocks_scripts' ));
-		add_action( 'wp_enqueue_scripts', array( $this,'enqueue_frontend_scripts' ));
 		add_action('wp_footer', array($this, 'render_gutenkit_popup'));
 	}
 
@@ -251,6 +250,7 @@ class PopupGenerator {
 		$postType = get_post_type($current_post_id);
 
 		$open_trigger = [];
+		global $is_popup_opened;
 
 		// check if the query returned any posts
 		if ($query->have_posts()) {
@@ -333,6 +333,7 @@ class PopupGenerator {
 		
 					if ($flag === 1) {
 						$this->show_popup_content($popupID);
+						$is_popup_opened = true;
 					}
 				}
 			}
@@ -356,11 +357,17 @@ class PopupGenerator {
 	
 							if($open_trigger[$popupID] == 'none') {
 								$this->show_popup_content($popupID);
+								$is_popup_opened = true;
 							}
 						}
 					}
 				}
 			}
+		}
+
+		if($is_popup_opened === true) {
+			// Enqueue the frontend scripts
+			$this->enqueue_frontend_scripts();
 		}
 	}
 
