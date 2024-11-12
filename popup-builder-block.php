@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Plugin URI: https://wpmet.com/plugin/gutenkit/
  * Author: Wpmet
- * Version: 1.0.2
+ * Version: 1.0.5
  * Author URI: https://wpmet.com/
  * License: GPL-3.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ final class PopupBuilderBlock {
 	 *
 	 * @var string
 	 */
-	const VERSION = '1.0.2';
+	const VERSION = '1.0.5';
 
 	/**
 	 * \Gutenkit class constructor.
@@ -50,12 +50,6 @@ final class PopupBuilderBlock {
 
 		// Register CPT
 		add_action('init', array( $this,'popup_cpt_menu'));
-
-		// Load after plugin activation
-		register_activation_hook( __FILE__, array( $this, 'activated_plugin' ) );
-
-		// Load after plugin deactivation
-		register_deactivation_hook( __FILE__, array( $this, 'deactivated_plugin' ) );
 
 		// Remove "View" link from post row actions
 		add_filter( 'post_row_actions', array( $this,'remove_popup_view_link'), 10, 2 );
@@ -152,44 +146,6 @@ final class PopupBuilderBlock {
 			unset( $actions['view'] );
 		}
 		return $actions;
-	}
-
-	/**
-	 * After activation hook method
-	 *
-	 * @return void
-	 * @since 1.0.0
-	 */
-	public function activated_plugin() {
-		$this->moduleStatus('active');
-	}
-
-	/**
-	 * After deactivation hook method
-	 *
-	 * @return void
-	 * @since 1.0.0
-	 */
-	public function deactivated_plugin() {
-		$this->moduleStatus('inactive');
-	}
-
-	/**
-	 * Module status update method
-	 *
-	 * @param string $status
-	 * @return void
-	 * @since 1.0.0
-	 */
-	public function moduleStatus($status) {
-		$modules_list = get_option('gutenkit_modules_list');
-
-		if ( $modules_list ) {
-			$new_modules_list = $modules_list;
-			$new_modules_list['popup-builder'] = array_merge($new_modules_list['popup-builder'], ['status' => $status]);
-
-			update_option('gutenkit_modules_list', $new_modules_list);
-		}
 	}
 
 	/**

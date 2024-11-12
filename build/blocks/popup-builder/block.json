@@ -51,6 +51,10 @@
       "type": "string",
       "default": "none"
     },
+    "preventScroll": {
+      "type": "boolean",
+      "default": false
+    },
     "pageLoadDelay": {
       "type": "number",
       "default": 1
