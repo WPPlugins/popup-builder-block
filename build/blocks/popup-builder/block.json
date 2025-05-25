@@ -1,19 +1,19 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "gutenkit-pro/popup-builder",
+  "name": "popup-builder-block/popup-builder",
   "version": "1.0.0",
   "title": "Popup Builder",
-  "category": "gutenkit",
+  "category": "popup-builder-block",
   "keywords": [
-    "gkit",
-    "gutenkit",
-    "gutenkit pro",
     "popup",
     "popup builder",
-    "popup block"
+    "popup block",
+    "popup editor",
+    "popup gutenberg",
+    "modal"
   ],
-  "description": "Popup block for Gutenkit Pro.",
+  "description": "Popup block for Popup Builder Block.",
   "example": {
     "attributes": {
       "preview": true
@@ -32,9 +32,20 @@
     "postId": {
       "type": "number"
     },
+    "campaignType": {
+      "type": "string",
+      "default": "popup"
+    },
+    "floatingBarPosition": {
+      "type": "string",
+      "default": "bottom"
+    },
     "variationSeleted": {
       "type": "boolean",
       "default": false
+    },
+    "variationType": {
+      "type": "string"
     },
     "entrAnimation": {
       "type": "string",
@@ -44,14 +55,36 @@
       "type": "string",
       "default": "fadeIn"
     },
-    "customSelector": {
-      "type": "string"
-    },
     "openTrigger": {
       "type": "string",
-      "default": "none"
+      "default": "page-load"
+    },
+    "displayConditions": {
+      "type": "array",
+      "default": [
+        {
+          "archive": "archive-all",
+          "archive-author": "all",
+          "archive-category": "all",
+          "archive-tag": "all",
+          "chosen": false,
+          "condition": "include",
+          "pageType": "entire-site",
+          "singular": "singular-front-page",
+          "singular-page": [],
+          "singular-page-child": [],
+          "singular-page-template": "all",
+          "singular-post": [],
+          "singular-post-cat": [],
+          "singular-post-tag": []
+        }
+      ]
     },
     "preventScroll": {
+      "type": "boolean",
+      "default": false
+    },
+    "popupkitBadge": {
       "type": "boolean",
       "default": false
     },
@@ -67,15 +100,67 @@
       "type": "number",
       "default": 3
     },
+    "timeZone": {
+      "type": "string",
+      "default": "siteTimeZone"
+    },
     "onDateValue": {
       "type": "string"
     },
     "offDateValue": {
       "type": "string"
     },
+    "customSelector": {
+      "type": "string"
+    },
     "scheduleDateTime": {
       "type": "boolean",
       "default": false
+    },
+    "displayDevice": {
+      "type": "object",
+      "default": {
+        "desktop": true,
+        "tablet": true,
+        "mobile": true
+      }
+    },
+    "userInfo": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Device",
+          "value": "device"
+        }
+      ]
+    },
+    "displayVisitor": {
+      "type": "string",
+      "default": "everyone"
+    },
+    "displayVisitorConvertion": {
+      "type": "boolean",
+      "default": true
+    },
+    "displayFrequency": {
+      "type": "string",
+      "default": "once-a-day"
+    },
+    "displayFrequencyVisits": {
+      "type": "number",
+      "default": 2
+    },
+    "returningVisitorDays": {
+      "type": "number",
+      "default": 2
+    },
+    "newVisitorDays": {
+      "type": "number",
+      "default": 2
+    },
+    "displayFrequencyDays": {
+      "type": "number",
+      "default": 2
     },
     "animationDuration": {
       "type": "number",
@@ -90,6 +175,18 @@
     "containerWidthMobile": {
       "type": "object"
     },
+    "containerWidthTabletLandscape": {
+      "type": "object"
+    },
+    "containerWidthMobileLandscape": {
+      "type": "object"
+    },
+    "containerWidthLaptop": {
+      "type": "object"
+    },
+    "containerWidthWideScreen": {
+      "type": "object"
+    },
     "containerCustomHeightDesktop": {
       "type": "object"
     },
@@ -97,6 +194,18 @@
       "type": "object"
     },
     "containerCustomHeightMobile": {
+      "type": "object"
+    },
+    "containerCustomHeightTabletLandscape": {
+      "type": "object"
+    },
+    "containerCustomHeightMobileLandscape": {
+      "type": "object"
+    },
+    "containerCustomHeightLaptop": {
+      "type": "object"
+    },
+    "containerCustomHeightWideScreen": {
       "type": "object"
     },
     "containerHeight": {
@@ -115,6 +224,18 @@
     "containerHorPositionMobile": {
       "type": "string"
     },
+    "containerHorPositionTabletLandscape": {
+      "type": "string"
+    },
+    "containerHorPositionMobileLandscape": {
+      "type": "string"
+    },
+    "containerHorPositionLaptop": {
+      "type": "string"
+    },
+    "containerHorPositionWideScreen": {
+      "type": "string"
+    },
     "containerVerPositionDesktop": {
       "type": "string"
     },
@@ -124,16 +245,46 @@
     "containerVerPositionMobile": {
       "type": "string"
     },
+    "containerVerPositionTabletLandscape": {
+      "type": "string"
+    },
+    "containerVerPositionMobileLandscape": {
+      "type": "string"
+    },
+    "containerVerPositionLaptop": {
+      "type": "string"
+    },
+    "containerVerPositionWideScreen": {
+      "type": "string"
+    },
     "containerBg": {
       "type": "object"
     },
     "containerPaddingDesktop": {
-      "type": "object"
+      "type": "object",
+      "default": {
+        "top": "20px",
+        "right": "20px",
+        "bottom": "20px",
+        "left": "20px"
+      }
     },
     "containerPaddingTablet": {
       "type": "object"
     },
     "containerPaddingMobile": {
+      "type": "object"
+    },
+    "containerPaddingTabletLandscape": {
+      "type": "object"
+    },
+    "containerPaddingMobileLandscape": {
+      "type": "object"
+    },
+    "containerPaddingLaptop": {
+      "type": "object"
+    },
+    "containerPaddingWideScreen": {
       "type": "object"
     },
     "containerMarginDesktop": {
@@ -143,6 +294,18 @@
       "type": "object"
     },
     "containerMarginMobile": {
+      "type": "object"
+    },
+    "containerMarginTabletLandscape": {
+      "type": "object"
+    },
+    "containerMarginMobileLandscape": {
+      "type": "object"
+    },
+    "containerMarginLaptop": {
+      "type": "object"
+    },
+    "containerMarginWideScreen": {
       "type": "object"
     },
     "containerBorder": {
@@ -155,6 +318,18 @@
       "type": "object"
     },
     "containerBorderRadiusMobile": {
+      "type": "object"
+    },
+    "containerBorderRadiusTabletLandscape": {
+      "type": "object"
+    },
+    "containerBorderRadiusMobileLandscape": {
+      "type": "object"
+    },
+    "containerBorderRadiusLaptop": {
+      "type": "object"
+    },
+    "containerBorderRadiusWideScreen": {
       "type": "object"
     },
     "containerBoxShadow": {
@@ -176,12 +351,26 @@
         "hasValue": true
       }
     },
+    "closeButtonBoxShadow": {
+      "type": "object"
+    },
+    "closeButtonHoverBoxShadow": {
+      "type": "object"
+    },
     "popupStyles": {
       "type": "object"
     },
     "useOverlay": {
       "type": "boolean",
       "default": true
+    },
+    "slidInHorizontalPosition": {
+      "type": "string",
+      "default": "right"
+    },
+    "slidInVerticalPosition": {
+      "type": "string",
+      "default": "bottom"
     },
     "outsideClose": {
       "type": "boolean",
@@ -191,7 +380,14 @@
       "type": "object",
       "default": {
         "backgroundType": "classic",
-        "backgroundColor": "#00000020"
+        "backgroundColor": "#00000050"
+      }
+    },
+    "overlayFullScreenBg": {
+      "type": "object",
+      "default": {
+        "backgroundType": "classic",
+        "backgroundColor": "#00000050"
       }
     },
     "useCloseButton": {
@@ -232,6 +428,9 @@
     "closeButtonBorder": {
       "type": "object"
     },
+    "closeButtonBorderHover": {
+      "type": "object"
+    },
     "closeButtonBorderRadiusDesktop": {
       "type": "object"
     },
@@ -239,6 +438,18 @@
       "type": "object"
     },
     "closeButtonBorderRadiusMobile": {
+      "type": "object"
+    },
+    "closeButtonBorderRadiusTabletLandscape": {
+      "type": "object"
+    },
+    "closeButtonBorderRadiusMobileLandscape": {
+      "type": "object"
+    },
+    "closeButtonBorderRadiusLaptop": {
+      "type": "object"
+    },
+    "closeButtonBorderRadiusWideScreen": {
       "type": "object"
     },
     "closeButtonVerticalPositionDesktop": {
@@ -250,6 +461,39 @@
     "closeButtonVerticalPositionMobile": {
       "type": "object"
     },
+    "closeButtonVerticalPositionTabletLandscape": {
+      "type": "object"
+    },
+    "closeButtonVerticalPositionMobileLandscape": {
+      "type": "object"
+    },
+    "closeButtonVerticalPositionLaptop": {
+      "type": "object"
+    },
+    "closeButtonVerticalPositionWideScreen": {
+      "type": "object"
+    },
+    "floatingBarOffsetDesktop": {
+      "type": "object"
+    },
+    "floatingBarOffsetTablet": {
+      "type": "object"
+    },
+    "floatingBarOffsetMobile": {
+      "type": "object"
+    },
+    "floatingBarOffsetTabletLandscape": {
+      "type": "object"
+    },
+    "floatingBarOffsetMobileLandscape": {
+      "type": "object"
+    },
+    "floatingBarOffsetLaptop": {
+      "type": "object"
+    },
+    "floatingBarOffsetWideScreen": {
+      "type": "object"
+    },
     "closeButtonHorizontalPositionDesktop": {
       "type": "object"
     },
@@ -257,6 +501,18 @@
       "type": "object"
     },
     "closeButtonHorizontalPositionMobile": {
+      "type": "object"
+    },
+    "closeButtonHorizontalPositionTabletLandscape": {
+      "type": "object"
+    },
+    "closeButtonHorizontalPositionMobileLandscape": {
+      "type": "object"
+    },
+    "closeButtonHorizontalPositionLaptop": {
+      "type": "object"
+    },
+    "closeButtonHorizontalPositionWideScreen": {
       "type": "object"
     },
     "closeButtonSizeDesktop": {
@@ -268,6 +524,18 @@
     "closeButtonSizeMobile": {
       "type": "object"
     },
+    "closeButtonSizeTabletLandscape": {
+      "type": "object"
+    },
+    "closeButtonSizeMobileLandscape": {
+      "type": "object"
+    },
+    "closeButtonSizeLaptop": {
+      "type": "object"
+    },
+    "closeButtonSizeWideScreen": {
+      "type": "object"
+    },
     "closeButtonPaddingDesktop": {
       "type": "object"
     },
@@ -276,11 +544,40 @@
     },
     "closeButtonPaddingMobile": {
       "type": "object"
+    },
+    "closeButtonPaddingTabletLandscape": {
+      "type": "object"
+    },
+    "closeButtonPaddingMobileLandscape": {
+      "type": "object"
+    },
+    "closeButtonPaddingLaptop": {
+      "type": "object"
+    },
+    "closeButtonPaddingWideScreen": {
+      "type": "object"
+    },
+    "showContainerOverlay": {
+      "type": "boolean",
+      "default": false
+    },
+    "containerBackgroundOverlay": {
+      "type": "object"
+    },
+    "containerBackgroundHoverOverlay": {
+      "type": "object"
+    },
+    "closeButtonPosition": {
+      "type": "string",
+      "default": "inside"
     }
   },
+  "usesContext": [
+    "postType",
+    "postId"
+  ],
   "supports": {
     "html": false,
-    "anchor": true,
     "align": [
       "wide",
       "full"

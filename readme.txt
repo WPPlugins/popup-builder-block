@@ -2,9 +2,9 @@
 Contributors: xpeedstudio, Ataurr, emranio
 Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.1
-Tested up to: 6.7
+Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 2.0.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -163,6 +163,52 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 == Screenshots ==
 
 == Changelog ==
+
+= PopupKit: 2.0.0 =
+* Added: Advanced image block
+* Added: Icon block
+* Added: Advanced paragraph block
+* Added: Heading block
+* Added: Admin menu
+* Added: Campaign admin page
+* Added: Status, views, conversion & conversion rate column in campaign page
+* Added: Subscribers admin page
+* Added: Filtering, searching & pagination in subscribers page
+* Added: Integration admin page
+* Added: Analytics admin page
+* Added: Filtering by date & campaign in analytics page
+* Added: Statistics & devices in analytics page
+* Added: Settings admin page
+* Added: Unfiltered file upload option in settings page
+* Added: Download remote image option in settings page
+* Added: User consent option in settings page
+* Added: Uninstall all data option in settings page
+* Added: Analytics data maximum storage period option in settings page
+* Added: Templates admin page
+* Added: Searching & filtering in templates page
+* Added: 180+ new templates in templates page
+* Tweaked: Moved schedule date and time in separate panel boly
+* Added: Display frequency settings
+* Tweaked: Renamed content panel of popup builder block's to display options
+* Added: Campaign types in display options
+* Added: Help text for open event in display options
+* Removed: Overlay switcher from display options
+* Tweaked: Renamed prevent background interaction to prevent background scroll
+* Added: Popupkit credit badge
+* Improved: Gutenberg editor experience
+* Added: Campaign status button in top toolbar
+* Added: Campaign details button in top toolbar
+* Added: Campaign settings button in top toolbar
+* Tweaked: Renamed conditions panel of popup builder block's to display conditions
+* Tweaked: Unlocked all previous conditions for free users
+* Added: WooCommerce options in display conditions for pro users
+* Added: Help text for display conditions
+* Added: IP blocking feature
+* Added: Collecting visitor's information feature
+* Added: Styling options for different campaign types
+* Added: Container overlay styles
+* Removed: GutenKit plugin dependency
+
 = PopupKit: 1.0.5 =
 * Added: Prevent Background Interaction
 * Fixed: Multiple custom selector not working
