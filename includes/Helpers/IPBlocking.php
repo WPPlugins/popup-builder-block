@@ -16,7 +16,7 @@ class IPBlocking{
         }
         // Get the visitor's IP address
         $visitor_ip = $this->get_visitor_ip();
-        $ip_settings = unserialize($post_meta['ipBlocking'][0]);
+        $ip_settings = $post_meta['ipBlocking'];
        
         if (
             $ip_settings['enable'] &&

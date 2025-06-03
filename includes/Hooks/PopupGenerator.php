@@ -66,9 +66,10 @@ class PopupGenerator {
 			$display_conditions  = $popup_conditions->display_conditions();
 			$freequency_settings = $popup_conditions->freequency_settings();
 			$ip_blocking         = $popup_conditions->ip_blocking();
-
-			if (! $display_conditions || ! $freequency_settings || $ip_blocking) {
-				continue;
+			$geolocation_targeting = $popup_conditions->geolocation_targeting();
+			
+			if (! $display_conditions || ! $freequency_settings || $ip_blocking || ! $geolocation_targeting) {
+				continue; // If any of the conditions are not met, skip to the next post.
 			}
 
 			// Outputs the popup iframe HTML.

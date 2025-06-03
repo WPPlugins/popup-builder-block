@@ -42,9 +42,9 @@ class FrequencySettings {
 	}
 
 	private function frequency_settings( $post_meta, $popup_id ) {
-		$displayFrequency         = $post_meta['displayFrequency'][0] ?? 'once-a-day';
-		$displayVisitor           = $post_meta['displayVisitor'][0] ?? 'everyone';
-		$displayVisitorConvertion = $post_meta['displayVisitorConvertion'][0] ?? 0;
+		$displayFrequency         = $post_meta['displayFrequency'] ?? 'once-a-day';
+		$displayVisitor           = $post_meta['displayVisitor'] ?? 'everyone';
+		$displayVisitorConvertion = $post_meta['displayVisitorConvertion'] ?? 0;
 
 		if ( $displayVisitorConvertion && $this->getCookie( "pbb_conversion_{$popup_id}" ) == 'true' ) {
 			return false;

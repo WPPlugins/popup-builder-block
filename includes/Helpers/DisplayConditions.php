@@ -55,7 +55,7 @@ class DisplayConditions {
 
 	private function display_conditions( $post_meta, $current_post_id, $post_type, $popup_id ) {
 		$current_post_type  = get_post_type( $current_post_id );
-		$display_conditions = unserialize( $post_meta['displayConditions'][0] ) ?? array();
+		$display_conditions = $post_meta['displayConditions'] ?? array();
 
 		if ( ! empty( $display_conditions ) ) {
 			foreach ( $display_conditions as $cond ) {
@@ -116,7 +116,7 @@ class DisplayConditions {
 							break;
 					}
 				} elseif ( $pageType === 'woocommerce' && is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
-					$match = apply_filters( 'pb/woocommerce/display_conditions', $cond, $popup_id );
+					$match = apply_filters( 'pbb/woocommerce/display_conditions', $cond, $popup_id );
 				}
 				
 

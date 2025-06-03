@@ -124,6 +124,12 @@
     "activeCampaignAccount": {
       "type": "object"
     },
+    "hubspotAccount": {
+      "type": "object"
+    },
+    "zapierAccount": {
+      "type": "object"
+    },
     "mailchimpDoubleOptin": {
       "type": "boolean",
       "default": false
@@ -132,6 +138,12 @@
       "type": "object"
     },
     "activeCampaignList": {
+      "type": "object"
+    },
+    "hubspotList": {
+      "type": "object"
+    },
+    "zapierList": {
       "type": "object"
     },
     "columnsGapDesktop": {

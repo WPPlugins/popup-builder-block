@@ -29,7 +29,7 @@ class PostMeta {
 	 * @return array An associative array containing the meta fields.
 	 */
 	public static function get_meta_fields() {
-		return array(
+		$meta_list = array(
 			'status'                   => array(
 				'type'         => 'boolean',
 				'single'       => true,
@@ -175,5 +175,7 @@ class PostMeta {
 				'default'      => 2,
 			),
 		);
+
+		return apply_filters( 'pbb/post_meta_fields', $meta_list );
 	}
 }

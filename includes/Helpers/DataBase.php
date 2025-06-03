@@ -361,7 +361,7 @@ class DataBase {
 	 * @return array
 	 * @since 1.0.0
 	 */
-	public static function getDB( $columns, $table, $where = '', $limit = 0, $count = false ) {
+	public static function getDB( $columns, $table, $where = '', $limit = 0, $count = false, $order_by = '' ) {
 		global $wpdb;
 
 		$table_name = $wpdb->prefix . $table;
@@ -375,6 +375,9 @@ class DataBase {
 		}
 		if ( $limit ) {
 			$sql .= " LIMIT $limit";
+		}
+		if ( $order_by ) {
+			$sql .= " ORDER BY $order_by";
 		}
 
 		return $wpdb->get_results( $sql ); // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared

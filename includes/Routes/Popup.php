@@ -147,23 +147,12 @@ class Popup extends Api {
 
 	public function insert_logs( $request ) {
 		$campaign_id = $request['postId'];
-		$user_info   = $request['userInfo'];
-		$location   = '';
-		$browser     = '';
-		$device      = '';
 
-		if ( in_array( 'location', $user_info ) ) {
-			$geoplugin = new GeoLocation();
-			$location = ! empty( $geoplugin->city ) ? $geoplugin->city . ', ' . $geoplugin->countryCode : '';
-		}
-
-		if( in_array( 'browser', $user_info) ) {
-			$browser = UserAgent::get_browser();
-		}
-
-		if( in_array( 'device', $user_info) ) {
-			$device = UserAgent::get_device();
-		}
+		$geoplugin = new GeoLocation();
+		$location = ! empty( $geoplugin->city ) ? $geoplugin->city . ', ' . $geoplugin->countryCode : '';
+		$browser = UserAgent::get_browser() ?? '';
+		$device = UserAgent::get_device();
+	
 
 		$user_details = array(
 			'browser' => $browser,
@@ -175,14 +164,14 @@ class Popup extends Api {
 		$current_date = date( 'Y-m-d' );
 		$log_id = DataBase::insertOrUpdateLog($campaign_id, $current_date, $device);
 
-		if(!empty($location)) DataBase::insertOrUpdateCountry($log_id, $geoplugin->countryCode);
 		if(!empty($browser)) DataBase::insertOrUpdateBrowser($log_id, $browser);
+		if(!empty($location)) DataBase::insertOrUpdateCountry($log_id, $geoplugin->countryCode);
 
 		return array(
 			'status'  => 'success',
 			'data'    => array(
 				'logId' => $log_id,
-				'userDetails'    => $user_details,
+				'userDetails'	=> $user_details,
 			),
 			'message' => 'Logs inserted successfully',
 		);

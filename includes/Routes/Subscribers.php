@@ -34,13 +34,14 @@ class Subscribers extends Api {
 		$data = json_decode($param->get_body(), true);
 		// Sanitize inputs
 		$campaign_id = sanitize_key($data['popup_id'] ?? '');
+		$campaign_title = get_the_title($campaign_id);
 		$email       = sanitize_email($data['email'] ?? '');
 		$name        = sanitize_text_field($data['name'] ?? '');
 		$form_data   = json_encode($data['form_data'] ?? []);
 		$user_data   = $data['user_data'] ?? [];
 
 		// Prepare data for database insertion
-		$subscriber_data = compact('campaign_id', 'email', 'name', 'form_data', 'user_data');
+		$subscriber_data = compact('campaign_id', 'campaign_title', 'email', 'name', 'form_data', 'user_data');
 
 		// Insert into the database
 		if (!DataBase::insertDB('pbb_subscribers', $subscriber_data)) {
@@ -60,9 +61,19 @@ class Subscribers extends Api {
 			$subscriber_data['fluentCRM'] = $data['fluentCRM'];
 		}
 
-		// Include fluentCRM data in the subscriber data before applying the filter
+		// Include activeCampaign data in the subscriber data before applying the filter
 		if (isset($data['activeCampaign'])) {
 			$subscriber_data['activeCampaign'] = $data['activeCampaign'];
+		}
+
+		// Include zapier data in the subscriber data before applying the filter
+		if (isset($data['zapier'])) {
+			$subscriber_data['zapier'] = $data['zapier'];
+		}
+
+		// Include hubspot data in the subscriber data before applying the filter
+		if (isset($data['hubspot'])) {
+			$subscriber_data['hubspot'] = $data['hubspot'];
 		}
 
 		// Apply integration filter
@@ -79,6 +90,7 @@ class Subscribers extends Api {
 		$param = $param->get_params();
 		$where = '';
 		$limit = 0;
+		$order_by = '';
 		if ( isset( $param['start'] ) && isset( $param['end'] ) ) {
 			$start = $param['start'];
 			$end   = $param['end'];
@@ -94,7 +106,11 @@ class Subscribers extends Api {
 			$limit = $param['limit'];
 		}
 
-		$data = DataBase::getDB( "*", 'pbb_subscribers', $where, $limit );
+		if ( isset( $param['order_by'] ) ) {
+			$order_by = $param['order_by'];
+		}
+
+		$data = DataBase::getDB( "*", 'pbb_subscribers', $where, $limit, false, $order_by );
 
 		if ( ! $data ) {
 			return array(

@@ -80,6 +80,10 @@
         }
       ]
     },
+    "geoTargets": {
+      "type": "array",
+      "default": []
+    },
     "preventScroll": {
       "type": "boolean",
       "default": false
