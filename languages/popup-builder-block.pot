@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PopupKit 2.0.2\n"
+"Project-Id-Version: PopupKit 2.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/popup-builder-block\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-06-03T11:54:59+00:00\n"
+"POT-Creation-Date: 2025-06-15T05:16:48+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: popup-builder-block\n"
@@ -262,8 +262,8 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:48
 #: src/blocks/advanced-paragraph/settings.js:43
-#: src/blocks/button/settings.js:67
-#: src/blocks/button/settings.js:79
+#: src/blocks/button/settings.js:40
+#: src/blocks/button/settings.js:52
 #: src/blocks/form/settings.js:173
 #: src/blocks/heading/settings.js:48
 #: src/blocks/heading/settings.js:213
@@ -282,7 +282,7 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:52
 #: src/blocks/advanced-paragraph/settings.js:47
-#: src/blocks/button/settings.js:71
+#: src/blocks/button/settings.js:44
 #: src/blocks/container/settings.js:42
 #: src/blocks/form/settings.js:177
 #: src/blocks/heading/settings.js:52
@@ -295,10 +295,10 @@ msgstr ""
 #: build/789.js:1
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/button/settings.js:175
+#: src/blocks/button/settings.js:121
 #: src/blocks/form/settings.js:270
 #: src/blocks/form/settings.js:402
-#: src/blocks/form/settings.js:867
+#: src/blocks/form/settings.js:902
 #: src/blocks/icon/settings.js:55
 #: src/blocks/icon/settings.js:57
 #: src/blocks/icon/settings.js:101
@@ -320,8 +320,8 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:82
 #: src/blocks/advanced-image/settings.js:876
 #: src/blocks/advanced-paragraph/settings.js:100
-#: src/blocks/button/settings.js:205
-#: src/blocks/form/settings.js:906
+#: src/blocks/button/settings.js:151
+#: src/blocks/form/settings.js:941
 #: src/blocks/heading/settings.js:285
 #: src/blocks/icon/settings.js:74
 msgid "Alignment"
@@ -337,9 +337,9 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:88
 #: src/blocks/advanced-image/settings.js:882
 #: src/blocks/advanced-paragraph/settings.js:102
-#: src/blocks/button/settings.js:207
+#: src/blocks/button/settings.js:153
 #: src/blocks/form/settings.js:412
-#: src/blocks/form/settings.js:925
+#: src/blocks/form/settings.js:960
 #: src/blocks/heading/settings.js:102
 #: src/blocks/heading/settings.js:287
 #: src/blocks/icon/settings.js:76
@@ -359,10 +359,10 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:93
 #: src/blocks/advanced-image/settings.js:887
 #: src/blocks/advanced-paragraph/settings.js:103
-#: src/blocks/button/settings.js:208
+#: src/blocks/button/settings.js:154
 #: src/blocks/container/settings.js:261
 #: src/blocks/container/settings.js:319
-#: src/blocks/form/settings.js:926
+#: src/blocks/form/settings.js:961
 #: src/blocks/heading/settings.js:288
 #: src/blocks/icon/settings.js:77
 #: src/blocks/popup-builder/settings.js:1657
@@ -382,9 +382,9 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:98
 #: src/blocks/advanced-image/settings.js:892
 #: src/blocks/advanced-paragraph/settings.js:104
-#: src/blocks/button/settings.js:209
+#: src/blocks/button/settings.js:155
 #: src/blocks/form/settings.js:417
-#: src/blocks/form/settings.js:927
+#: src/blocks/form/settings.js:962
 #: src/blocks/heading/settings.js:103
 #: src/blocks/heading/settings.js:289
 #: src/blocks/icon/settings.js:78
@@ -396,7 +396,7 @@ msgstr ""
 #: build/200.js:1
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/form/settings.js:876
+#: src/blocks/form/settings.js:911
 #: src/blocks/icon/settings.js:104
 #: src/blocks/popup-builder/settings.js:2186
 msgid "Size"
@@ -418,14 +418,14 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:1031
 #: src/blocks/advanced-paragraph/settings.js:174
 #: src/blocks/advanced-paragraph/settings.js:238
-#: src/blocks/button/settings.js:336
-#: src/blocks/button/settings.js:430
-#: src/blocks/button/settings.js:539
+#: src/blocks/button/settings.js:282
+#: src/blocks/button/settings.js:376
+#: src/blocks/button/settings.js:485
 #: src/blocks/container/settings.js:531
 #: src/blocks/container/settings.js:589
 #: src/blocks/container/settings.js:644
-#: src/blocks/form/settings.js:724
-#: src/blocks/form/settings.js:1056
+#: src/blocks/form/settings.js:759
+#: src/blocks/form/settings.js:1091
 #: src/blocks/icon/settings.js:150
 #: src/blocks/popup-builder/settings.js:2027
 #: src/blocks/popup-builder/settings.js:2263
@@ -443,14 +443,14 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:1035
 #: src/blocks/advanced-paragraph/settings.js:178
 #: src/blocks/advanced-paragraph/settings.js:242
-#: src/blocks/button/settings.js:340
-#: src/blocks/button/settings.js:434
-#: src/blocks/button/settings.js:543
+#: src/blocks/button/settings.js:286
+#: src/blocks/button/settings.js:380
+#: src/blocks/button/settings.js:489
 #: src/blocks/container/settings.js:535
 #: src/blocks/container/settings.js:593
 #: src/blocks/container/settings.js:648
-#: src/blocks/form/settings.js:728
-#: src/blocks/form/settings.js:1060
+#: src/blocks/form/settings.js:763
+#: src/blocks/form/settings.js:1095
 #: src/blocks/icon/settings.js:154
 #: src/blocks/popup-builder/settings.js:2031
 #: src/blocks/popup-builder/settings.js:2270
@@ -471,13 +471,13 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:268
 #: src/blocks/advanced-paragraph/settings.js:321
 #: src/blocks/advanced-paragraph/settings.js:422
-#: src/blocks/button/settings.js:350
-#: src/blocks/button/settings.js:374
-#: src/blocks/form/settings.js:870
-#: src/blocks/heading/settings.js:309
-#: src/blocks/heading/settings.js:422
-#: src/blocks/heading/settings.js:553
-#: src/blocks/heading/settings.js:810
+#: src/blocks/button/settings.js:296
+#: src/blocks/button/settings.js:320
+#: src/blocks/form/settings.js:905
+#: src/blocks/heading/settings.js:343
+#: src/blocks/heading/settings.js:456
+#: src/blocks/heading/settings.js:587
+#: src/blocks/heading/settings.js:844
 #: src/blocks/icon/settings.js:163
 #: src/blocks/icon/settings.js:213
 #: src/blocks/popup-builder/settings.js:2285
@@ -488,12 +488,12 @@ msgstr ""
 #: build/200.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/form/settings.js:649
-#: src/blocks/form/settings.js:747
-#: src/blocks/form/settings.js:785
-#: src/blocks/form/settings.js:823
-#: src/blocks/form/settings.js:1075
-#: src/blocks/form/settings.js:1106
-#: src/blocks/form/settings.js:1180
+#: src/blocks/form/settings.js:782
+#: src/blocks/form/settings.js:820
+#: src/blocks/form/settings.js:858
+#: src/blocks/form/settings.js:1110
+#: src/blocks/form/settings.js:1141
+#: src/blocks/form/settings.js:1215
 #: src/blocks/icon/settings.js:170
 #: src/blocks/icon/settings.js:220
 msgid "Background Color"
@@ -512,16 +512,16 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:287
 #: src/blocks/advanced-paragraph/settings.js:390
 #: src/blocks/advanced-paragraph/settings.js:459
-#: src/blocks/button/settings.js:465
-#: src/blocks/button/settings.js:509
+#: src/blocks/button/settings.js:411
+#: src/blocks/button/settings.js:455
 #: src/blocks/container/settings.js:677
 #: src/blocks/container/settings.js:722
-#: src/blocks/form/settings.js:763
-#: src/blocks/form/settings.js:801
-#: src/blocks/form/settings.js:839
-#: src/blocks/form/settings.js:1135
-#: src/blocks/form/settings.js:1197
-#: src/blocks/heading/settings.js:495
+#: src/blocks/form/settings.js:798
+#: src/blocks/form/settings.js:836
+#: src/blocks/form/settings.js:874
+#: src/blocks/form/settings.js:1170
+#: src/blocks/form/settings.js:1232
+#: src/blocks/heading/settings.js:529
 #: src/blocks/icon/settings.js:184
 #: src/blocks/icon/settings.js:238
 #: src/blocks/popup-builder/settings.js:1957
@@ -535,12 +535,12 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:688
 #: src/blocks/advanced-image/settings.js:844
-#: src/blocks/form/settings.js:769
-#: src/blocks/form/settings.js:807
-#: src/blocks/form/settings.js:845
-#: src/blocks/form/settings.js:1090
-#: src/blocks/form/settings.js:1121
-#: src/blocks/form/settings.js:1190
+#: src/blocks/form/settings.js:804
+#: src/blocks/form/settings.js:842
+#: src/blocks/form/settings.js:880
+#: src/blocks/form/settings.js:1125
+#: src/blocks/form/settings.js:1156
+#: src/blocks/form/settings.js:1225
 #: src/blocks/icon/settings.js:202
 #: src/blocks/icon/settings.js:256
 #: src/blocks/popup-builder/settings.js:2001
@@ -561,14 +561,16 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:303
 #: src/blocks/advanced-paragraph/settings.js:359
 #: src/blocks/advanced-paragraph/settings.js:475
-#: src/blocks/button/settings.js:269
+#: src/blocks/button/settings.js:215
 #: src/blocks/container/settings.js:491
-#: src/blocks/form/settings.js:859
-#: src/blocks/form/settings.js:888
-#: src/blocks/form/settings.js:1149
-#: src/blocks/form/settings.js:1211
-#: src/blocks/heading/settings.js:460
-#: src/blocks/heading/settings.js:588
+#: src/blocks/form/settings.js:656
+#: src/blocks/form/settings.js:894
+#: src/blocks/form/settings.js:923
+#: src/blocks/form/settings.js:1184
+#: src/blocks/form/settings.js:1246
+#: src/blocks/heading/settings.js:309
+#: src/blocks/heading/settings.js:494
+#: src/blocks/heading/settings.js:622
 #: src/blocks/icon/settings.js:268
 #: src/blocks/popup-builder/settings.js:1979
 #: src/blocks/popup-builder/settings.js:2450
@@ -586,16 +588,18 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:552
 #: src/blocks/advanced-paragraph/settings.js:124
 #: src/blocks/advanced-paragraph/settings.js:491
-#: src/blocks/button/settings.js:288
+#: src/blocks/button/settings.js:234
 #: src/blocks/container/settings.js:509
-#: src/blocks/form/settings.js:1142
-#: src/blocks/form/settings.js:1204
-#: src/blocks/heading/settings.js:328
-#: src/blocks/heading/settings.js:568
-#: src/blocks/heading/settings.js:656
-#: src/blocks/heading/settings.js:704
-#: src/blocks/heading/settings.js:821
-#: src/blocks/heading/settings.js:900
+#: src/blocks/form/settings.js:673
+#: src/blocks/form/settings.js:1177
+#: src/blocks/form/settings.js:1239
+#: src/blocks/heading/settings.js:326
+#: src/blocks/heading/settings.js:362
+#: src/blocks/heading/settings.js:602
+#: src/blocks/heading/settings.js:690
+#: src/blocks/heading/settings.js:738
+#: src/blocks/heading/settings.js:855
+#: src/blocks/heading/settings.js:934
 #: src/blocks/icon/settings.js:286
 #: src/blocks/popup-builder/settings.js:1902
 msgid "Margin"
@@ -603,7 +607,7 @@ msgstr ""
 
 #: build/311.js:1
 #: src/blocks/heading/settings.js:62
-#: src/blocks/heading/settings.js:307
+#: src/blocks/heading/settings.js:341
 msgid "Title"
 msgstr ""
 
@@ -683,7 +687,7 @@ msgstr ""
 
 #: build/311.js:1
 #: src/blocks/heading/settings.js:111
-#: src/blocks/heading/settings.js:551
+#: src/blocks/heading/settings.js:585
 msgid "Subtitle"
 msgstr ""
 
@@ -724,7 +728,7 @@ msgstr ""
 
 #: build/311.js:1
 #: src/blocks/heading/settings.js:166
-#: src/blocks/heading/settings.js:808
+#: src/blocks/heading/settings.js:842
 msgid "Title Description"
 msgstr ""
 
@@ -740,7 +744,7 @@ msgstr ""
 
 #: build/311.js:1
 #: src/blocks/heading/settings.js:202
-#: src/blocks/heading/settings.js:922
+#: src/blocks/heading/settings.js:956
 msgid "Shadow Text"
 msgstr ""
 
@@ -751,7 +755,7 @@ msgstr ""
 
 #: build/311.js:1
 #: src/blocks/heading/settings.js:223
-#: src/blocks/heading/settings.js:843
+#: src/blocks/heading/settings.js:877
 msgid "Separator"
 msgstr ""
 
@@ -844,8 +848,8 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/advanced-paragraph/index.js:1
 #: src/blocks/advanced-paragraph/settings.js:328
-#: src/blocks/heading/settings.js:314
-#: src/blocks/heading/settings.js:429
+#: src/blocks/heading/settings.js:348
+#: src/blocks/heading/settings.js:463
 msgid "Hover Color"
 msgstr ""
 
@@ -859,10 +863,10 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:212
 #: src/blocks/advanced-paragraph/settings.js:349
 #: src/blocks/advanced-paragraph/settings.js:427
-#: src/blocks/button/settings.js:312
-#: src/blocks/form/settings.js:1045
-#: src/blocks/heading/settings.js:319
-#: src/blocks/heading/settings.js:450
+#: src/blocks/button/settings.js:258
+#: src/blocks/form/settings.js:1080
+#: src/blocks/heading/settings.js:353
+#: src/blocks/heading/settings.js:484
 msgid "Text Shadow"
 msgstr ""
 
@@ -876,68 +880,68 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:230
 #: src/blocks/advanced-paragraph/settings.js:335
 #: src/blocks/advanced-paragraph/settings.js:417
-#: src/blocks/button/settings.js:306
-#: src/blocks/form/settings.js:683
-#: src/blocks/form/settings.js:714
-#: src/blocks/form/settings.js:1039
-#: src/blocks/form/settings.js:1170
-#: src/blocks/heading/settings.js:338
-#: src/blocks/heading/settings.js:436
-#: src/blocks/heading/settings.js:560
-#: src/blocks/heading/settings.js:815
-#: src/blocks/heading/settings.js:948
+#: src/blocks/button/settings.js:252
+#: src/blocks/form/settings.js:718
+#: src/blocks/form/settings.js:749
+#: src/blocks/form/settings.js:1074
+#: src/blocks/form/settings.js:1205
+#: src/blocks/heading/settings.js:372
+#: src/blocks/heading/settings.js:470
+#: src/blocks/heading/settings.js:594
+#: src/blocks/heading/settings.js:849
+#: src/blocks/heading/settings.js:982
 msgid "Typography"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:346
+#: src/blocks/heading/settings.js:380
 msgid "Border Width"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:354
+#: src/blocks/heading/settings.js:388
 msgid "Border Height"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/heading/settings.js:362
-#: src/blocks/heading/settings.js:745
+#: src/blocks/heading/settings.js:396
+#: src/blocks/heading/settings.js:779
 #: src/blocks/popup-builder/settings.js:2237
 msgid "Vertical Position"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:375
+#: src/blocks/heading/settings.js:409
 msgid "Right Gap"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:390
+#: src/blocks/heading/settings.js:424
 msgid "Left Gap"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:403
+#: src/blocks/heading/settings.js:437
 msgid "Border Color"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:420
+#: src/blocks/heading/settings.js:454
 msgid "Focused Title"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/advanced-paragraph/index.js:1
 #: src/blocks/advanced-paragraph/settings.js:342
-#: src/blocks/heading/settings.js:443
+#: src/blocks/heading/settings.js:477
 msgid "Text Decoration Color"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/advanced-paragraph/index.js:1
 #: src/blocks/advanced-paragraph/settings.js:377
-#: src/blocks/heading/settings.js:479
+#: src/blocks/heading/settings.js:513
 msgid "Use background on text"
 msgstr ""
 
@@ -953,11 +957,11 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:406
 #: src/blocks/advanced-paragraph/settings.js:436
 #: src/blocks/container/settings.js:526
-#: src/blocks/heading/settings.js:489
-#: src/blocks/heading/settings.js:517
-#: src/blocks/heading/settings.js:614
-#: src/blocks/heading/settings.js:627
-#: src/blocks/heading/settings.js:675
+#: src/blocks/heading/settings.js:523
+#: src/blocks/heading/settings.js:551
+#: src/blocks/heading/settings.js:648
+#: src/blocks/heading/settings.js:661
+#: src/blocks/heading/settings.js:709
 #: src/blocks/popup-builder/settings.js:1929
 #: src/blocks/popup-builder/settings.js:2085
 #: src/blocks/popup-builder/settings.js:2103
@@ -969,30 +973,30 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/advanced-paragraph/index.js:1
 #: src/blocks/advanced-paragraph/settings.js:399
-#: src/blocks/heading/settings.js:507
-#: src/blocks/heading/settings.js:607
+#: src/blocks/heading/settings.js:541
+#: src/blocks/heading/settings.js:641
 msgid "Use Text Fill"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:526
+#: src/blocks/heading/settings.js:560
 msgid "Use Stroke"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:533
-#: src/blocks/heading/settings.js:959
+#: src/blocks/heading/settings.js:567
+#: src/blocks/heading/settings.js:993
 msgid "Stroke Width"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:541
-#: src/blocks/heading/settings.js:967
+#: src/blocks/heading/settings.js:575
+#: src/blocks/heading/settings.js:1001
 msgid "Stroke Color"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:625
+#: src/blocks/heading/settings.js:659
 msgid "Subtitle Border Left"
 msgstr ""
 
@@ -1001,16 +1005,16 @@ msgstr ""
 #: build/891.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:248
-#: src/blocks/button/settings.js:237
-#: src/blocks/heading/settings.js:634
-#: src/blocks/heading/settings.js:682
-#: src/blocks/heading/settings.js:849
+#: src/blocks/button/settings.js:183
+#: src/blocks/heading/settings.js:668
+#: src/blocks/heading/settings.js:716
+#: src/blocks/heading/settings.js:883
 #: src/blocks/popup-builder/settings.js:1558
 msgid "Width"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:673
+#: src/blocks/heading/settings.js:707
 msgid "Subtitle Border Right"
 msgstr ""
 
@@ -1018,45 +1022,45 @@ msgstr ""
 #: build/891.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:345
-#: src/blocks/heading/settings.js:723
-#: src/blocks/heading/settings.js:871
+#: src/blocks/heading/settings.js:757
+#: src/blocks/heading/settings.js:905
 #: src/blocks/popup-builder/settings.js:1585
 msgid "Height"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:774
+#: src/blocks/heading/settings.js:808
 msgid "Outline"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:782
+#: src/blocks/heading/settings.js:816
 msgid "Outline Radius"
 msgstr ""
 
 #: build/311.js:1
-#: src/blocks/heading/settings.js:892
+#: src/blocks/heading/settings.js:926
 msgid "Separator color"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/form/settings.js:934
-#: src/blocks/heading/settings.js:925
+#: src/blocks/form/settings.js:969
+#: src/blocks/heading/settings.js:959
 #: src/blocks/popup-builder/settings.js:1684
 msgid "Position"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:742
-#: src/blocks/form/settings.js:780
-#: src/blocks/form/settings.js:818
-#: src/blocks/form/settings.js:1070
-#: src/blocks/form/settings.js:1101
-#: src/blocks/form/settings.js:1175
-#: src/blocks/heading/settings.js:953
+#: src/blocks/form/settings.js:777
+#: src/blocks/form/settings.js:815
+#: src/blocks/form/settings.js:853
+#: src/blocks/form/settings.js:1105
+#: src/blocks/form/settings.js:1136
+#: src/blocks/form/settings.js:1210
+#: src/blocks/heading/settings.js:987
 msgid "Text Color"
 msgstr ""
 
@@ -1070,19 +1074,19 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:647
 #: src/blocks/advanced-image/settings.js:803
 #: src/blocks/advanced-paragraph/settings.js:443
-#: src/blocks/button/settings.js:425
-#: src/blocks/button/settings.js:445
-#: src/blocks/button/settings.js:489
+#: src/blocks/button/settings.js:371
+#: src/blocks/button/settings.js:391
+#: src/blocks/button/settings.js:435
 #: src/blocks/container/settings.js:639
 #: src/blocks/container/settings.js:659
 #: src/blocks/container/settings.js:704
-#: src/blocks/form/settings.js:757
-#: src/blocks/form/settings.js:795
-#: src/blocks/form/settings.js:833
-#: src/blocks/form/settings.js:1085
-#: src/blocks/form/settings.js:1116
-#: src/blocks/form/settings.js:1185
-#: src/blocks/heading/settings.js:957
+#: src/blocks/form/settings.js:792
+#: src/blocks/form/settings.js:830
+#: src/blocks/form/settings.js:868
+#: src/blocks/form/settings.js:1120
+#: src/blocks/form/settings.js:1151
+#: src/blocks/form/settings.js:1220
+#: src/blocks/heading/settings.js:991
 #: src/blocks/popup-builder/settings.js:1944
 #: src/blocks/popup-builder/settings.js:2323
 #: src/blocks/popup-builder/settings.js:2395
@@ -1278,85 +1282,73 @@ msgid "Overlay"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:81
+#: src/blocks/button/settings.js:54
 msgid "Click Events"
-msgstr ""
-
-#: build/789.js:1
-#: src/blocks/button/settings.js:117
-msgid "Open Campaign"
-msgstr ""
-
-#: build/789.js:1
-#: build/blocks/form/index.js:1
-#: src/blocks/button/settings.js:130
-#: src/blocks/form/settings.js:318
-msgid "Close Campaign"
 msgstr ""
 
 #: build/789.js:1
 #: build/891.js:1
 #: src/blocks/advanced-image/settings.js:223
-#: src/blocks/button/settings.js:150
+#: src/blocks/button/settings.js:96
 msgid "Track Conversion"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:162
+#: src/blocks/button/settings.js:108
 msgid "Enable to track conversions when the button is clicked."
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:167
+#: src/blocks/button/settings.js:113
 msgid "Add Icon"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:181
+#: src/blocks/button/settings.js:127
 msgid "Button Position"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:191
+#: src/blocks/button/settings.js:137
 msgid "Between Space"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/button/settings.js:234
+#: src/blocks/button/settings.js:180
 #: src/blocks/form/settings.js:307
-#: src/blocks/form/settings.js:895
+#: src/blocks/form/settings.js:930
 msgid "Button"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/button/settings.js:320
-#: src/blocks/form/settings.js:1156
+#: src/blocks/button/settings.js:266
+#: src/blocks/form/settings.js:1191
 msgid "Icon Size"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/button/settings.js:363
-#: src/blocks/button/settings.js:386
-#: src/blocks/form/settings.js:1080
-#: src/blocks/form/settings.js:1111
+#: src/blocks/button/settings.js:309
+#: src/blocks/button/settings.js:332
+#: src/blocks/form/settings.js:1115
+#: src/blocks/form/settings.js:1146
 msgid "Icon Color"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:393
+#: src/blocks/button/settings.js:339
 msgid "Transform Y"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:406
+#: src/blocks/button/settings.js:352
 msgid "Transform X"
 msgstr ""
 
 #: build/789.js:1
-#: src/blocks/button/settings.js:534
+#: src/blocks/button/settings.js:480
 msgid "Shadow"
 msgstr ""
 
@@ -1513,7 +1505,7 @@ msgstr ""
 #: build/891.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/advanced-image/settings.js:976
-#: src/blocks/form/settings.js:699
+#: src/blocks/form/settings.js:734
 msgid "Spacing"
 msgstr ""
 
@@ -1969,6 +1961,11 @@ msgid "Copy Text"
 msgstr ""
 
 #: build/blocks/form/index.js:1
+#: src/blocks/form/settings.js:318
+msgid "Close Campaign"
+msgstr ""
+
+#: build/blocks/form/index.js:1
 #: src/blocks/form/settings.js:319
 msgid "Reload The Page"
 msgstr ""
@@ -2096,70 +2093,70 @@ msgid "Form"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:656
+#: src/blocks/form/settings.js:691
 msgid "Columns Gap"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:668
+#: src/blocks/form/settings.js:703
 msgid "Rows Gap"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:681
+#: src/blocks/form/settings.js:716
 msgid "Label"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:688
+#: src/blocks/form/settings.js:723
 msgid "label Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:693
+#: src/blocks/form/settings.js:728
 msgid "Mark Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:712
+#: src/blocks/form/settings.js:747
 msgid "Field"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:732
+#: src/blocks/form/settings.js:767
 msgid "Focus"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:752
-#: src/blocks/form/settings.js:790
-#: src/blocks/form/settings.js:828
+#: src/blocks/form/settings.js:787
+#: src/blocks/form/settings.js:825
+#: src/blocks/form/settings.js:863
 msgid "Placeholder Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:898
+#: src/blocks/form/settings.js:933
 msgid "Use Position"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:948
+#: src/blocks/form/settings.js:983
 msgid "Horizontal Orientation"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:968
-#: src/blocks/form/settings.js:1012
+#: src/blocks/form/settings.js:1003
+#: src/blocks/form/settings.js:1047
 msgid "Offset"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:992
+#: src/blocks/form/settings.js:1027
 msgid "Vertical Orientation"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1168
+#: src/blocks/form/settings.js:1203
 msgid "Submission Message"
 msgstr ""
 

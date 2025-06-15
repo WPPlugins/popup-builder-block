@@ -46,6 +46,48 @@
     "formBgColor": {
       "type": "string"
     },
+    "formPaddingDesktop": {
+      "type": "object"
+    },
+    "formPaddingTablet": {
+      "type": "object"
+    },
+    "formPaddingMobile": {
+      "type": "object"
+    },
+    "formPaddingTabletLandscape": {
+      "type": "object"
+    },
+    "formPaddingMobileLandscape": {
+      "type": "object"
+    },
+    "formPaddingLaptop": {
+      "type": "object"
+    },
+    "formPaddingWideScreen": {
+      "type": "object"
+    },
+    "formMarginDesktop": {
+      "type": "object"
+    },
+    "formMarginTablet": {
+      "type": "object"
+    },
+    "formMarginMobile": {
+      "type": "object"
+    },
+    "formMarginTabletLandscape": {
+      "type": "object"
+    },
+    "formMarginMobileLandscape": {
+      "type": "object"
+    },
+    "formMarginLaptop": {
+      "type": "object"
+    },
+    "formMarginWideScreen": {
+      "type": "object"
+    },
     "buttonWidthDesktop": {
       "type": "object",
       "default": {
