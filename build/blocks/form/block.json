@@ -132,6 +132,10 @@
       "type": "boolean",
       "default": true
     },
+    "closeCampaignDelay": {
+      "type": "number",
+      "default": 3
+    },
     "istrackConversion": {
       "type": "boolean",
       "default": true
