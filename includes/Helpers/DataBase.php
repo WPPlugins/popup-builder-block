@@ -355,6 +355,24 @@ class DataBase {
 		return $wpdb->insert_id;
 	}
 
+	public static function insert_subscriber( $data ) {
+		if ( empty( $data['email'] ) || ! is_email( $data['email'] ) ) {
+			return rest_ensure_response([
+				'status'  => 'error',
+				'message' => esc_html__('Invalid email address', 'popup-builder-block')
+			]);
+		}
+
+		$is_old_data = DataBase::getDB( 'id', 'pbb_subscribers', "email = '" . esc_sql( $data['email'] ) . "' AND campaign_id = " . esc_sql( $data['campaign_id'] ), 1 );
+
+		// Insert into the database
+		if ( $is_old_data ) {
+			return false;
+		}
+
+		return DataBase::insertDB( 'pbb_subscribers', $data );
+	}
+
 	/**
 	 * Get data from database table.
 	 *

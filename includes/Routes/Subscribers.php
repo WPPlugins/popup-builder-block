@@ -38,7 +38,7 @@ class Subscribers extends Api {
 		// Decode request body
 		$data = json_decode($param->get_body(), true);
 		// Sanitize inputs
-		$campaign_id = sanitize_key($data['popup_id'] ?? '');
+		$campaign_id = absint($data['popup_id'] ?? '');
 		$campaign_title = get_the_title($campaign_id);
 		$email       = sanitize_email($data['email'] ?? '');
 		$name        = sanitize_text_field($data['name'] ?? '');
@@ -48,11 +48,13 @@ class Subscribers extends Api {
 		// Prepare data for database insertion
 		$subscriber_data = compact('campaign_id', 'campaign_title', 'email', 'name', 'form_data', 'user_data');
 
+		$is_inserted = DataBase::insert_subscriber($subscriber_data);
+
 		// Insert into the database
-		if (!DataBase::insertDB('pbb_subscribers', $subscriber_data)) {
+		if (!$is_inserted) {
 			return rest_ensure_response([
 				'status'  => 'error',
-				'message' => esc_html__('Failed to insert subscriber', 'popup-builder-block')
+				'message' => esc_html__('You have already submitted this form', 'popup-builder-block')
 			]);
 		}
 
@@ -65,6 +67,8 @@ class Subscribers extends Api {
 			'hubspot',
 			'pabbly',
 			'aweber',
+			'zoho',
+			'mailerlite',
 		];
 
 		// Loop through integrations and add to subscriber data if present

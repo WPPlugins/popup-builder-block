@@ -185,6 +185,12 @@
     "aweberAccount": {
       "type": "object"
     },
+    "zohoAccount": {
+      "type": "object"
+    },
+    "mailerliteAccount": {
+      "type": "object"
+    },
     "mailchimpDoubleOptin": {
       "type": "boolean",
       "default": false

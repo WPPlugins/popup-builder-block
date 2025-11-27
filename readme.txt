@@ -1,10 +1,10 @@
 === Popup builder with Gamification, Multi-Step Popups, Page-Level Targeting, and WooCommerce Triggers ===
-Contributors: xpeedstudio, Ataurr, emranio
+Contributors: Roxnor, Ataurr
 Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.1
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.1.4
+Stable tag: 2.1.5
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -237,6 +237,12 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 == Screenshots ==
 
 == Changelog ==
+
+= PopupKit: 2.1.5 (2025-10-13) =
+* Fixed: Heading block focused text background issue
+* Fixed: Compatibility issue with classic editor
+* Fixed: Duplicate subscriber entries and improve error handling
+* Improved: Template preview UI/UX
 
 = PopupKit: 2.1.4 (2025-09-28) =
 * Fixed: Text shadow not working

@@ -18,6 +18,9 @@ class Cpt {
 		add_action( 'admin_init', array( $this, 'assign_capabilities' ) );
 		add_action( 'init', array( $this, 'popup_builder_cpt' ) );
 
+		// Force block editor for our CPT even with Classic Editor active
+		add_filter( 'use_block_editor_for_post_type', array( $this, 'force_block_editor_for_popup_cpt' ), 999, 2 );
+
 		// For Adding Views Column in Popup Builder Block
 		add_filter( 'manage_popupkit-campaigns_posts_columns', array( $this, 'add_campaign_custom_column' ) );
 		add_action( 'manage_popupkit-campaigns_posts_custom_column', array( $this, 'set_campaign_custom_column_value' ), 10, 2 );
@@ -206,5 +209,22 @@ class Cpt {
 				),
 			)
 		);
+	}
+
+	/**
+	 * Forces the block editor to be used for the popup campaign post type.
+	 *
+	 * This function ensures that the block editor (Gutenberg) is always used for the
+	 * 'popupkit-campaigns' post type, even when the Classic Editor plugin is active.
+	 *
+	 * @param bool   $use_block_editor Whether to use the block editor.
+	 * @param string $post_type        The post type being checked.
+	 * @return bool True if this is our CPT, otherwise the original value.
+	 */
+	public function force_block_editor_for_popup_cpt( $use_block_editor, $post_type ) {
+		if ( 'popupkit-campaigns' === $post_type ) {
+			return true;
+		}
+		return $use_block_editor;
 	}
 }

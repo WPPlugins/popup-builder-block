@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Plugin URI: https://wpmet.com/plugin/popupkit
  * Author: Wpmet
- * Version: 2.1.4
+ * Version: 2.1.5
  * Author URI: https://wpmet.com/
  * License: GPL-3.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ final class PopupBuilderBlock {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.1.4';
+	const VERSION = '2.1.5';
 
 	/**
 	 * \PopupKit class constructor.
@@ -106,7 +106,7 @@ final class PopupBuilderBlock {
 			if ( ! class_exists( 'PopupBuilderBlockPro' ) ) {
 				$popup_kit_pro_link = sprintf(
 					'<a href="%1$s" target="_blank" style="font-weight: 700; color: #b32d2e;">%2$s</a>',
-					'https://wpmet.com/plugin/popupkit/pricing/',
+					'https://wpmet.com/ftopro',
 					esc_html__( 'Get PopupKit Pro', 'popup-builder-block' )
 				);
 

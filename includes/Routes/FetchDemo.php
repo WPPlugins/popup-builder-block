@@ -36,7 +36,7 @@ class FetchDemo extends Api {
 
 		// Fetch the content using wp_remote_get
 		$new_url  = add_query_arg( 'preview', 'true', $url );
-		$response = wp_remote_get( $new_url );
+		$response = wp_safe_remote_get( $new_url );
 		if ( is_wp_error( $response ) ) {
 			return new \WP_REST_Response( array( 'error' => 'Error fetching content' ), 500 );
 		}
