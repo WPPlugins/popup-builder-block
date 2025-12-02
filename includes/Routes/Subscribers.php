@@ -20,11 +20,56 @@ class Subscribers extends Api {
                 'endpoint'            => '/subscribers',
                 'methods'             => 'GET',
                 'callback'            => 'get_subscribers_data',
+				'args' => array(
+					'start' => array(
+						'required' => false,
+						'validate_callback' => function($param, $request, $key) {
+							if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $param)) {
+								return true;
+							}
+							return new \WP_Error(
+								'rest_invalid_param',
+								sprintf(__('Invalid %s format. Expected YYYY-MM-DD.', 'popup-builder-block'), $key),
+								['status' => 400]
+							);
+						},
+					),
+					'end' => array(
+						'required' => false,
+						'validate_callback' => function($param, $request, $key) {
+							if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $param)) {
+								return true;
+							}
+							return new \WP_Error(
+								'rest_invalid_param',
+								sprintf(__('Invalid %s format. Expected YYYY-MM-DD.', 'popup-builder-block'), $key),
+								['status' => 400]
+							);
+						},
+					),
+					'order_by' => array(
+						'required' => false,
+						'sanitize_callback' => 'sanitize_text_field'
+					),
+					'limit' => array(
+						'required' => false,
+						'sanitize_callback' => 'absint'
+					),
+					'campaign_id' => array(
+						'required' => false,
+						'sanitize_callback' => 'absint'
+					),
+				),
             ],
             [
                 'endpoint'            => '/subscribers',
                 'methods'             => 'DELETE',
                 'callback'            => 'delete_subscribers_data',
+				'args' => array(
+					'id' => array(
+						'required' => true,
+					),
+				),
             ]
         ];
     }
@@ -69,6 +114,8 @@ class Subscribers extends Api {
 			'aweber',
 			'zoho',
 			'mailerlite',
+			'convertKit',
+			'webhook'
 		];
 
 		// Loop through integrations and add to subscriber data if present
@@ -90,18 +137,18 @@ class Subscribers extends Api {
 
 	public function get_subscribers_data( $param ) {
 		$param = $param->get_params();
-		$where = '';
+		$where = array();
 		$limit = 0;
 		$order_by = '';
 		if ( isset( $param['start'] ) && isset( $param['end'] ) ) {
 			$start = $param['start'];
 			$end   = $param['end'];
-			$where = "date BETWEEN '$start 00:00:00' AND '$end 23:59:59'";
+			$where["date BETWEEN %s AND %s"] = array( "$start 00:00:00", "$end 23:59:59" );
 		}
 
 		if ( isset( $param['campaign_id'] ) ) {
 			$campaign_id = $param['campaign_id'];
-			$where      .= " AND campaign_id = $campaign_id";
+			$where["campaign_id = %d"] = $campaign_id;
 		}
 
 		if ( isset( $param['limit'] ) ) {

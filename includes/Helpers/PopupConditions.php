@@ -33,6 +33,9 @@ class PopupConditions {
 		return $clean_meta;
 	}
 
+	public function get_post_meta() {
+		return $this->post_meta;
+	}
 
 	public function display_conditions() {
 		$display_conditions = new DisplayConditions( $this->post_meta, $this->current_post_id, $this->post_type, $this->popup_id );
@@ -64,5 +67,9 @@ class PopupConditions {
 
 	public function adblock_detection() {
 		return apply_filters( 'pbb/adblock/detection', true, $this->post_meta );
+	}
+
+	public function abtest_active() {
+		return apply_filters( 'pbb/abtest/active', false, $this->post_meta );
 	}
 }

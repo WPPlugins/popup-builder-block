@@ -191,6 +191,15 @@
     "mailerliteAccount": {
       "type": "object"
     },
+    "convertKitAccount": {
+      "type": "object"
+    },
+    "convertKitList": {
+      "type": "object"
+    },
+    "webhookAccount": {
+      "type": "object"
+    },
     "mailchimpDoubleOptin": {
       "type": "boolean",
       "default": false

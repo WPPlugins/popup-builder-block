@@ -20,11 +20,6 @@ class Cpt {
 
 		// Force block editor for our CPT even with Classic Editor active
 		add_filter( 'use_block_editor_for_post_type', array( $this, 'force_block_editor_for_popup_cpt' ), 999, 2 );
-
-		// For Adding Views Column in Popup Builder Block
-		add_filter( 'manage_popupkit-campaigns_posts_columns', array( $this, 'add_campaign_custom_column' ) );
-		add_action( 'manage_popupkit-campaigns_posts_custom_column', array( $this, 'set_campaign_custom_column_value' ), 10, 2 );
-		add_action( 'rest_api_init', array( $this, 'register_author_name_rest_field' ) );
 	}
 
 	/**
@@ -107,108 +102,6 @@ class Cpt {
 			$role->add_cap( 'delete_popup' );
 			$role->add_cap( 'read_popup' );
 		}
-	}
-	/**
-	 * Adds custom columns to the campaign post type in the admin list table.
-	 *
-	 * This function modifies the columns displayed in the admin list table for the campaign post type.
-	 * It adds custom columns for Status, Views, Conversion, and Conversion Rate, while retaining the
-	 * default columns for Checkbox, Title, Author, and Date.
-	 *
-	 * @param array $columns An array of existing columns.
-	 * @return array $new_columns An array of modified columns with custom columns added.
-	 */
-	public function add_campaign_custom_column( $columns ) {
-		$new_columns                    = array();
-		$new_columns['cb']              = $columns['cb'];
-		$new_columns['title']           = $columns['title'];
-		$new_columns['status']          = esc_html__( 'Status', 'popup-builder-block' );
-		$new_columns['views']           = esc_html__( 'Views', 'popup-builder-block' );
-		$new_columns['conversion']      = esc_html__( 'Conversion', 'popup-builder-block' );
-		$new_columns['conversion_rate'] = esc_html__( 'Conversion Rate', 'popup-builder-block' );
-
-		// Append the remaining default columns
-		if ( isset( $columns['author'] ) ) {
-			$new_columns['author'] = $columns['author'];
-		}
-		if ( isset( $columns['date'] ) ) {
-			$new_columns['date'] = $columns['date'];
-		}
-
-		return $new_columns;
-	}
-
-	/**
-	 * Populate the custom columns with post meta values.
-	 *
-	 * @param string $column  The name of the column to display.
-	 * @param int    $post_id The ID of the current post.
-	 *
-	 * @return void
-	 */
-	public function set_campaign_custom_column_value( $column, $post_id ) {
-		if ( $column === 'views' ) {
-			$views = DataBase::getDB( 'campaign_id, SUM(views) AS total_views', 'pbb_logs', "campaign_id = $post_id GROUP BY campaign_id;" );
-			echo esc_attr( empty($views) ? 0 : $views[0]->{'total_views'} );
-		}
-
-		if ( $column === 'status' ) {
-			$status = get_post_meta( $post_id, 'status', true );
-
-			if ( get_post_status( $post_id ) !== 'publish' ) {
-				$status = esc_html__( 'Popup not published', 'popup-builder-block' );
-			} else {
-				$is_checked = $status ? 'checked' : '';
-				$status     =
-				"<div class='pbb-toggle-button'>
-					<input id='pbb-toggle-{$post_id}' type='checkbox' {$is_checked} class='pbb-toggle-checkbox' data-popup-id={$post_id}>
-					<label for='pbb-toggle-{$post_id}' aria-label='Switch to enable or disable popup'></label>
-				</div>";
-			}
-
-			echo $status; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-		}
-
-		if ( $column === 'conversion' ) {
-			$conversion = DataBase::getDB( 'campaign_id, SUM(converted) AS total_converted', 'pbb_logs', "campaign_id = $post_id GROUP BY campaign_id;" );
-			echo esc_attr( empty($conversion) ? 0 : $conversion[0]->{'total_converted'} );
-		}
-
-		if ( $column === 'conversion_rate' ) {
-			$views = DataBase::getDB( 'campaign_id, SUM(views) AS total_views', 'pbb_logs', "campaign_id = $post_id GROUP BY campaign_id;" );
-			$views = empty($views) ? 0 : $views[0]->{'total_views'};
-			$conversion = DataBase::getDB( 'campaign_id, SUM(converted) AS total_converted', 'pbb_logs', "campaign_id = $post_id GROUP BY campaign_id;" );
-			$conversion = empty($conversion) ? 0 : $conversion[0]->{'total_converted'};
-
-			$conversion_rate = $views > 0 ? round( ( $conversion / $views ) * 100, 2 ) : 0;
-
-			echo esc_attr( $conversion_rate ) . '%';
-		}
-	}
-
-	/**
-	 * Registers a custom REST field for the author name in the 'popupkit-campaigns' post type.
-	 *
-	 * This function adds a custom REST field to the 'popupkit-campaigns' post type, allowing
-	 * retrieval of the author's display name via the REST API.
-	 *
-	 * @return void
-	 */
-	public function register_author_name_rest_field() {
-		register_rest_field(
-			'popupkit-campaigns',
-			'author_name',
-			array(
-				'get_callback'    => function ( $post_arr ) {
-					$author_id = $post_arr['author'] ?? 0;
-					return get_the_author_meta( 'display_name', $author_id );
-				},
-				'schema' => array(
-					'type'        => 'string',
-					'description' => __( 'Author display name', 'popup-builder-block' ),
-				),
-			)
-		);
 	}
 
 	/**

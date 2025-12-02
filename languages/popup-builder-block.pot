@@ -2,16 +2,16 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PopupKit 2.1.5\n"
+"Project-Id-Version: PopupKit 2.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/popup-builder-block\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-10-13T09:48:22+00:00\n"
+"POT-Creation-Date: 2025-12-01T08:58:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: popup-builder-block\n"
 
 #. Plugin Name of the plugin
@@ -44,32 +44,32 @@ msgstr ""
 
 #: includes/Admin/Admin.php:52
 #: includes/Admin/Admin.php:53
-#: includes/Hooks/Cpt.php:37
-#: includes/Hooks/Cpt.php:39
-#: includes/Hooks/Cpt.php:43
+#: includes/Hooks/Cpt.php:32
+#: includes/Hooks/Cpt.php:34
+#: includes/Hooks/Cpt.php:38
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:336
+#: src/admin/campaign/index.js:491
 msgid "Campaigns"
 msgstr ""
 
 #: includes/Admin/Admin.php:60
 #: includes/Admin/Admin.php:61
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:227
+#: src/admin/subscribers/index.js:266
 msgid "Subscribers"
 msgstr ""
 
 #: includes/Admin/Admin.php:68
 #: includes/Admin/Admin.php:69
 #: build/admin/dashboard/index.js:1
-#: src/admin/analytics/components/Header.js:11
+#: src/admin/analytics/components/Header.js:94
 msgid "Analytics"
 msgstr ""
 
 #: includes/Admin/Admin.php:76
 #: includes/Admin/Admin.php:77
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:498
+#: src/blocks/form/settings.js:540
 msgid "Integrations"
 msgstr ""
 
@@ -80,66 +80,44 @@ msgstr ""
 
 #: includes/Admin/Admin.php:92
 #: includes/Admin/Admin.php:93
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/index.js:85
+msgid "A/B Testing"
+msgstr ""
+
+#: includes/Admin/Admin.php:100
+#: includes/Admin/Admin.php:101
 msgid "Settings"
 msgstr ""
 
-#: includes/Helpers/DataBase.php:362
+#: includes/Helpers/DataBase.php:458
 msgid "Invalid email address"
 msgstr ""
 
-#: includes/Hooks/Cpt.php:38
+#: includes/Hooks/Cpt.php:33
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:180
+#: src/admin/analytics/components/Campaign.js:75
+#: src/admin/subscribers/index.js:220
 msgid "Campaign"
 msgstr ""
 
-#: includes/Hooks/Cpt.php:40
-#: includes/Hooks/Cpt.php:41
+#: includes/Hooks/Cpt.php:35
+#: includes/Hooks/Cpt.php:36
 msgid "Create Blank"
 msgstr ""
 
-#: includes/Hooks/Cpt.php:42
+#: includes/Hooks/Cpt.php:37
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Repeater.js:86
 msgid "Edit Campaign"
 msgstr ""
 
-#: includes/Hooks/Cpt.php:44
+#: includes/Hooks/Cpt.php:39
 msgid "Search Campaign"
 msgstr ""
 
-#: includes/Hooks/Cpt.php:50
+#: includes/Hooks/Cpt.php:45
 msgid "organize and manage popup campaigns"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:125
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:37
-msgid "Status"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:126
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:39
-msgid "Views"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:127
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:40
-msgid "Conversion"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:128
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:41
-msgid "Conversion Rate"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:159
-msgid "Popup not published"
-msgstr ""
-
-#: includes/Hooks/Cpt.php:208
-msgid "Author display name"
 msgstr ""
 
 #: includes/Libs/UnfilteredFileSupport.php:75
@@ -264,19 +242,29 @@ msgstr ""
 msgid "Onboard data saved successfully."
 msgstr ""
 
-#: includes/Routes/Subscribers.php:57
+#: includes/Routes/Popup.php:48
+#: includes/Routes/Popup.php:61
+#: includes/Routes/Popup.php:97
+#: includes/Routes/Popup.php:110
+#: includes/Routes/Subscribers.php:32
+#: includes/Routes/Subscribers.php:45
+#, php-format
+msgid "Invalid %s format. Expected YYYY-MM-DD."
+msgstr ""
+
+#: includes/Routes/Subscribers.php:102
 msgid "You have already submitted this form"
 msgstr ""
 
-#: includes/Routes/Subscribers.php:87
+#: includes/Routes/Subscribers.php:134
 msgid "Form data submitted successfully"
 msgstr ""
 
-#: includes/Routes/Subscribers.php:128
+#: includes/Routes/Subscribers.php:175
 msgid "Form data fetched successfully"
 msgstr ""
 
-#: includes/Routes/Subscribers.php:149
+#: includes/Routes/Subscribers.php:196
 msgid "Form data deleted successfully"
 msgstr ""
 
@@ -315,11 +303,11 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:43
 #: src/blocks/button/settings.js:102
 #: src/blocks/button/settings.js:114
-#: src/blocks/form/settings.js:212
+#: src/blocks/form/settings.js:254
 #: src/blocks/heading/settings.js:48
 #: src/blocks/heading/settings.js:213
 #: src/blocks/icon/settings.js:41
-#: src/blocks/popup-builder/settings.js:215
+#: src/blocks/popup-builder/settings.js:219
 msgid "Content"
 msgstr ""
 
@@ -335,10 +323,10 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:47
 #: src/blocks/button/settings.js:106
 #: src/blocks/container/settings.js:42
-#: src/blocks/form/settings.js:216
+#: src/blocks/form/settings.js:258
 #: src/blocks/heading/settings.js:52
 #: src/blocks/icon/settings.js:45
-#: src/blocks/popup-builder/settings.js:219
+#: src/blocks/popup-builder/settings.js:223
 msgid "Style"
 msgstr ""
 
@@ -347,13 +335,13 @@ msgstr ""
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/button/settings.js:216
-#: src/blocks/form/settings.js:309
-#: src/blocks/form/settings.js:454
-#: src/blocks/form/settings.js:1066
+#: src/blocks/form/settings.js:351
+#: src/blocks/form/settings.js:496
+#: src/blocks/form/settings.js:1177
 #: src/blocks/icon/settings.js:55
 #: src/blocks/icon/settings.js:57
 #: src/blocks/icon/settings.js:101
-#: src/blocks/popup-builder/settings.js:2623
+#: src/blocks/popup-builder/settings.js:2627
 msgid "Icon"
 msgstr ""
 
@@ -372,7 +360,7 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:876
 #: src/blocks/advanced-paragraph/settings.js:100
 #: src/blocks/button/settings.js:246
-#: src/blocks/form/settings.js:1105
+#: src/blocks/form/settings.js:1216
 #: src/blocks/heading/settings.js:285
 #: src/blocks/icon/settings.js:74
 msgid "Alignment"
@@ -389,13 +377,13 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:882
 #: src/blocks/advanced-paragraph/settings.js:102
 #: src/blocks/button/settings.js:248
-#: src/blocks/form/settings.js:464
-#: src/blocks/form/settings.js:1124
+#: src/blocks/form/settings.js:506
+#: src/blocks/form/settings.js:1235
 #: src/blocks/heading/settings.js:102
 #: src/blocks/heading/settings.js:287
 #: src/blocks/icon/settings.js:76
-#: src/blocks/popup-builder/settings.js:2188
-#: src/blocks/popup-builder/settings.js:2354
+#: src/blocks/popup-builder/settings.js:2192
+#: src/blocks/popup-builder/settings.js:2358
 msgid "Left"
 msgstr ""
 
@@ -413,13 +401,13 @@ msgstr ""
 #: src/blocks/button/settings.js:249
 #: src/blocks/container/settings.js:261
 #: src/blocks/container/settings.js:319
-#: src/blocks/form/settings.js:1125
+#: src/blocks/form/settings.js:1236
 #: src/blocks/heading/settings.js:288
 #: src/blocks/icon/settings.js:77
-#: src/blocks/popup-builder/settings.js:2131
-#: src/blocks/popup-builder/settings.js:2196
-#: src/blocks/popup-builder/settings.js:2245
-#: src/blocks/popup-builder/settings.js:2327
+#: src/blocks/popup-builder/settings.js:2135
+#: src/blocks/popup-builder/settings.js:2200
+#: src/blocks/popup-builder/settings.js:2249
+#: src/blocks/popup-builder/settings.js:2331
 msgid "Center"
 msgstr ""
 
@@ -434,22 +422,22 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:892
 #: src/blocks/advanced-paragraph/settings.js:104
 #: src/blocks/button/settings.js:250
-#: src/blocks/form/settings.js:469
-#: src/blocks/form/settings.js:1126
+#: src/blocks/form/settings.js:511
+#: src/blocks/form/settings.js:1237
 #: src/blocks/heading/settings.js:103
 #: src/blocks/heading/settings.js:289
 #: src/blocks/icon/settings.js:78
-#: src/blocks/popup-builder/settings.js:2204
-#: src/blocks/popup-builder/settings.js:2362
+#: src/blocks/popup-builder/settings.js:2208
+#: src/blocks/popup-builder/settings.js:2366
 msgid "Right"
 msgstr ""
 
 #: build/200.js:1
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/form/settings.js:1075
+#: src/blocks/form/settings.js:1186
 #: src/blocks/icon/settings.js:104
-#: src/blocks/popup-builder/settings.js:2665
+#: src/blocks/popup-builder/settings.js:2669
 msgid "Size"
 msgstr ""
 
@@ -475,11 +463,11 @@ msgstr ""
 #: src/blocks/container/settings.js:531
 #: src/blocks/container/settings.js:589
 #: src/blocks/container/settings.js:644
-#: src/blocks/form/settings.js:923
-#: src/blocks/form/settings.js:1256
+#: src/blocks/form/settings.js:1034
+#: src/blocks/form/settings.js:1367
 #: src/blocks/icon/settings.js:150
-#: src/blocks/popup-builder/settings.js:2506
-#: src/blocks/popup-builder/settings.js:2742
+#: src/blocks/popup-builder/settings.js:2510
+#: src/blocks/popup-builder/settings.js:2746
 msgid "Normal"
 msgstr ""
 
@@ -500,11 +488,11 @@ msgstr ""
 #: src/blocks/container/settings.js:535
 #: src/blocks/container/settings.js:593
 #: src/blocks/container/settings.js:648
-#: src/blocks/form/settings.js:927
-#: src/blocks/form/settings.js:1260
+#: src/blocks/form/settings.js:1038
+#: src/blocks/form/settings.js:1371
 #: src/blocks/icon/settings.js:154
-#: src/blocks/popup-builder/settings.js:2510
-#: src/blocks/popup-builder/settings.js:2749
+#: src/blocks/popup-builder/settings.js:2514
+#: src/blocks/popup-builder/settings.js:2753
 msgid "Hover"
 msgstr ""
 
@@ -524,27 +512,27 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:428
 #: src/blocks/button/settings.js:392
 #: src/blocks/button/settings.js:416
-#: src/blocks/form/settings.js:1069
+#: src/blocks/form/settings.js:1180
 #: src/blocks/heading/settings.js:343
 #: src/blocks/heading/settings.js:457
 #: src/blocks/heading/settings.js:592
 #: src/blocks/heading/settings.js:849
 #: src/blocks/icon/settings.js:163
 #: src/blocks/icon/settings.js:213
-#: src/blocks/popup-builder/settings.js:2764
-#: src/blocks/popup-builder/settings.js:2836
+#: src/blocks/popup-builder/settings.js:2768
+#: src/blocks/popup-builder/settings.js:2840
 msgid "Color"
 msgstr ""
 
 #: build/200.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:813
-#: src/blocks/form/settings.js:946
-#: src/blocks/form/settings.js:984
-#: src/blocks/form/settings.js:1022
-#: src/blocks/form/settings.js:1275
-#: src/blocks/form/settings.js:1306
-#: src/blocks/form/settings.js:1380
+#: src/blocks/form/settings.js:924
+#: src/blocks/form/settings.js:1057
+#: src/blocks/form/settings.js:1095
+#: src/blocks/form/settings.js:1133
+#: src/blocks/form/settings.js:1386
+#: src/blocks/form/settings.js:1417
+#: src/blocks/form/settings.js:1491
 #: src/blocks/icon/settings.js:170
 #: src/blocks/icon/settings.js:220
 msgid "Background Color"
@@ -567,16 +555,16 @@ msgstr ""
 #: src/blocks/button/settings.js:551
 #: src/blocks/container/settings.js:677
 #: src/blocks/container/settings.js:722
-#: src/blocks/form/settings.js:962
-#: src/blocks/form/settings.js:1000
-#: src/blocks/form/settings.js:1038
-#: src/blocks/form/settings.js:1335
-#: src/blocks/form/settings.js:1397
+#: src/blocks/form/settings.js:1073
+#: src/blocks/form/settings.js:1111
+#: src/blocks/form/settings.js:1149
+#: src/blocks/form/settings.js:1446
+#: src/blocks/form/settings.js:1508
 #: src/blocks/heading/settings.js:534
 #: src/blocks/icon/settings.js:184
 #: src/blocks/icon/settings.js:238
-#: src/blocks/popup-builder/settings.js:2431
-#: src/blocks/popup-builder/settings.js:2907
+#: src/blocks/popup-builder/settings.js:2435
+#: src/blocks/popup-builder/settings.js:2911
 msgid "Border Radius"
 msgstr ""
 
@@ -586,17 +574,17 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:688
 #: src/blocks/advanced-image/settings.js:844
-#: src/blocks/form/settings.js:968
-#: src/blocks/form/settings.js:1006
-#: src/blocks/form/settings.js:1044
-#: src/blocks/form/settings.js:1290
-#: src/blocks/form/settings.js:1321
-#: src/blocks/form/settings.js:1390
+#: src/blocks/form/settings.js:1079
+#: src/blocks/form/settings.js:1117
+#: src/blocks/form/settings.js:1155
+#: src/blocks/form/settings.js:1401
+#: src/blocks/form/settings.js:1432
+#: src/blocks/form/settings.js:1501
 #: src/blocks/icon/settings.js:202
 #: src/blocks/icon/settings.js:256
-#: src/blocks/popup-builder/settings.js:2475
-#: src/blocks/popup-builder/settings.js:2815
-#: src/blocks/popup-builder/settings.js:2887
+#: src/blocks/popup-builder/settings.js:2479
+#: src/blocks/popup-builder/settings.js:2819
+#: src/blocks/popup-builder/settings.js:2891
 msgid "Box Shadow"
 msgstr ""
 
@@ -614,17 +602,17 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:482
 #: src/blocks/button/settings.js:310
 #: src/blocks/container/settings.js:491
-#: src/blocks/form/settings.js:820
-#: src/blocks/form/settings.js:1058
-#: src/blocks/form/settings.js:1087
-#: src/blocks/form/settings.js:1349
-#: src/blocks/form/settings.js:1411
+#: src/blocks/form/settings.js:931
+#: src/blocks/form/settings.js:1169
+#: src/blocks/form/settings.js:1198
+#: src/blocks/form/settings.js:1460
+#: src/blocks/form/settings.js:1522
 #: src/blocks/heading/settings.js:309
 #: src/blocks/heading/settings.js:499
 #: src/blocks/heading/settings.js:627
 #: src/blocks/icon/settings.js:268
-#: src/blocks/popup-builder/settings.js:2453
-#: src/blocks/popup-builder/settings.js:2929
+#: src/blocks/popup-builder/settings.js:2457
+#: src/blocks/popup-builder/settings.js:2933
 msgid "Padding"
 msgstr ""
 
@@ -641,9 +629,9 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:498
 #: src/blocks/button/settings.js:329
 #: src/blocks/container/settings.js:509
-#: src/blocks/form/settings.js:837
-#: src/blocks/form/settings.js:1342
-#: src/blocks/form/settings.js:1404
+#: src/blocks/form/settings.js:948
+#: src/blocks/form/settings.js:1453
+#: src/blocks/form/settings.js:1515
 #: src/blocks/heading/settings.js:326
 #: src/blocks/heading/settings.js:363
 #: src/blocks/heading/settings.js:607
@@ -652,13 +640,11 @@ msgstr ""
 #: src/blocks/heading/settings.js:860
 #: src/blocks/heading/settings.js:939
 #: src/blocks/icon/settings.js:286
-#: src/blocks/popup-builder/settings.js:2376
+#: src/blocks/popup-builder/settings.js:2380
 msgid "Margin"
 msgstr ""
 
 #: build/311.js:1
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:36
 #: src/blocks/heading/settings.js:62
 #: src/blocks/heading/settings.js:341
 msgid "Title"
@@ -857,10 +843,10 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/heading/settings.js:251
-#: src/blocks/popup-builder/settings.js:2123
-#: src/blocks/popup-builder/settings.js:2237
-#: src/blocks/popup-builder/settings.js:2289
-#: src/blocks/popup-builder/settings.js:2319
+#: src/blocks/popup-builder/settings.js:2127
+#: src/blocks/popup-builder/settings.js:2241
+#: src/blocks/popup-builder/settings.js:2293
+#: src/blocks/popup-builder/settings.js:2323
 msgid "Top"
 msgstr ""
 
@@ -877,10 +863,10 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/heading/settings.js:254
-#: src/blocks/popup-builder/settings.js:2139
-#: src/blocks/popup-builder/settings.js:2253
-#: src/blocks/popup-builder/settings.js:2297
-#: src/blocks/popup-builder/settings.js:2335
+#: src/blocks/popup-builder/settings.js:2143
+#: src/blocks/popup-builder/settings.js:2257
+#: src/blocks/popup-builder/settings.js:2301
+#: src/blocks/popup-builder/settings.js:2339
 msgid "Bottom"
 msgstr ""
 
@@ -894,7 +880,7 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/heading/settings.js:282
-#: src/blocks/popup-builder/settings.js:564
+#: src/blocks/popup-builder/settings.js:568
 msgid "General"
 msgstr ""
 
@@ -917,7 +903,7 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:354
 #: src/blocks/advanced-paragraph/settings.js:433
 #: src/blocks/button/settings.js:353
-#: src/blocks/form/settings.js:1244
+#: src/blocks/form/settings.js:1355
 #: src/blocks/heading/settings.js:353
 #: src/blocks/heading/settings.js:488
 msgid "Text Shadow"
@@ -934,10 +920,10 @@ msgstr ""
 #: src/blocks/advanced-paragraph/settings.js:337
 #: src/blocks/advanced-paragraph/settings.js:423
 #: src/blocks/button/settings.js:347
-#: src/blocks/form/settings.js:882
-#: src/blocks/form/settings.js:913
-#: src/blocks/form/settings.js:1238
-#: src/blocks/form/settings.js:1370
+#: src/blocks/form/settings.js:993
+#: src/blocks/form/settings.js:1024
+#: src/blocks/form/settings.js:1349
+#: src/blocks/form/settings.js:1481
 #: src/blocks/heading/settings.js:373
 #: src/blocks/heading/settings.js:471
 #: src/blocks/heading/settings.js:599
@@ -960,7 +946,7 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/heading/settings.js:397
 #: src/blocks/heading/settings.js:784
-#: src/blocks/popup-builder/settings.js:2716
+#: src/blocks/popup-builder/settings.js:2720
 msgid "Vertical Position"
 msgstr ""
 
@@ -1015,11 +1001,11 @@ msgstr ""
 #: src/blocks/heading/settings.js:653
 #: src/blocks/heading/settings.js:666
 #: src/blocks/heading/settings.js:714
-#: src/blocks/popup-builder/settings.js:2403
-#: src/blocks/popup-builder/settings.js:2564
-#: src/blocks/popup-builder/settings.js:2582
-#: src/blocks/popup-builder/settings.js:2783
-#: src/blocks/popup-builder/settings.js:2855
+#: src/blocks/popup-builder/settings.js:2407
+#: src/blocks/popup-builder/settings.js:2568
+#: src/blocks/popup-builder/settings.js:2586
+#: src/blocks/popup-builder/settings.js:2787
+#: src/blocks/popup-builder/settings.js:2859
 msgid "Background"
 msgstr ""
 
@@ -1062,7 +1048,7 @@ msgstr ""
 #: src/blocks/heading/settings.js:673
 #: src/blocks/heading/settings.js:721
 #: src/blocks/heading/settings.js:888
-#: src/blocks/popup-builder/settings.js:2032
+#: src/blocks/popup-builder/settings.js:2036
 msgid "Width"
 msgstr ""
 
@@ -1077,7 +1063,7 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:345
 #: src/blocks/heading/settings.js:762
 #: src/blocks/heading/settings.js:910
-#: src/blocks/popup-builder/settings.js:2059
+#: src/blocks/popup-builder/settings.js:2063
 msgid "Height"
 msgstr ""
 
@@ -1099,20 +1085,20 @@ msgstr ""
 #: build/311.js:1
 #: build/blocks/form/index.js:1
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/form/settings.js:1133
+#: src/blocks/form/settings.js:1244
 #: src/blocks/heading/settings.js:964
-#: src/blocks/popup-builder/settings.js:2158
+#: src/blocks/popup-builder/settings.js:2162
 msgid "Position"
 msgstr ""
 
 #: build/311.js:1
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:941
-#: src/blocks/form/settings.js:979
-#: src/blocks/form/settings.js:1017
-#: src/blocks/form/settings.js:1270
-#: src/blocks/form/settings.js:1301
-#: src/blocks/form/settings.js:1375
+#: src/blocks/form/settings.js:1052
+#: src/blocks/form/settings.js:1090
+#: src/blocks/form/settings.js:1128
+#: src/blocks/form/settings.js:1381
+#: src/blocks/form/settings.js:1412
+#: src/blocks/form/settings.js:1486
 #: src/blocks/heading/settings.js:992
 msgid "Text Color"
 msgstr ""
@@ -1133,16 +1119,16 @@ msgstr ""
 #: src/blocks/container/settings.js:639
 #: src/blocks/container/settings.js:659
 #: src/blocks/container/settings.js:704
-#: src/blocks/form/settings.js:956
-#: src/blocks/form/settings.js:994
-#: src/blocks/form/settings.js:1032
-#: src/blocks/form/settings.js:1285
-#: src/blocks/form/settings.js:1316
-#: src/blocks/form/settings.js:1385
+#: src/blocks/form/settings.js:1067
+#: src/blocks/form/settings.js:1105
+#: src/blocks/form/settings.js:1143
+#: src/blocks/form/settings.js:1396
+#: src/blocks/form/settings.js:1427
+#: src/blocks/form/settings.js:1496
 #: src/blocks/heading/settings.js:996
-#: src/blocks/popup-builder/settings.js:2418
-#: src/blocks/popup-builder/settings.js:2802
-#: src/blocks/popup-builder/settings.js:2874
+#: src/blocks/popup-builder/settings.js:2422
+#: src/blocks/popup-builder/settings.js:2806
+#: src/blocks/popup-builder/settings.js:2878
 msgid "Border"
 msgstr ""
 
@@ -1155,7 +1141,7 @@ msgstr ""
 #: build/701.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/container/settings.js:50
-#: src/blocks/popup-builder/settings.js:2025
+#: src/blocks/popup-builder/settings.js:2029
 msgid "Container"
 msgstr ""
 
@@ -1246,7 +1232,7 @@ msgstr ""
 #: build/701.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/container/settings.js:271
-#: src/blocks/form/settings.js:478
+#: src/blocks/form/settings.js:520
 msgid "Space Between"
 msgstr ""
 
@@ -1303,7 +1289,7 @@ msgstr ""
 #: src/blocks/container/settings.js:557
 #: src/blocks/container/settings.js:620
 #: src/blocks/container/settings.js:743
-#: src/blocks/popup-builder/settings.js:2536
+#: src/blocks/popup-builder/settings.js:2540
 msgid "Transition Duration"
 msgstr ""
 
@@ -1317,7 +1303,7 @@ msgstr ""
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/advanced-image/settings.js:1022
 #: src/blocks/container/settings.js:579
-#: src/blocks/popup-builder/settings.js:2496
+#: src/blocks/popup-builder/settings.js:2500
 msgid "Show Overlay"
 msgstr ""
 
@@ -1329,8 +1315,8 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:1057
 #: src/blocks/container/settings.js:603
 #: src/blocks/container/settings.js:614
-#: src/blocks/popup-builder/settings.js:2519
-#: src/blocks/popup-builder/settings.js:2530
+#: src/blocks/popup-builder/settings.js:2523
+#: src/blocks/popup-builder/settings.js:2534
 msgid "Overlay"
 msgstr ""
 
@@ -1340,7 +1326,7 @@ msgstr ""
 #: src/blocks/advanced-image/settings.js:129
 #: src/blocks/advanced-image/settings.js:186
 #: src/blocks/button/settings.js:48
-#: src/blocks/form/settings.js:170
+#: src/blocks/form/settings.js:212
 msgid "None"
 msgstr ""
 
@@ -1372,7 +1358,7 @@ msgstr ""
 #: build/789.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/button/settings.js:85
-#: src/blocks/form/settings.js:194
+#: src/blocks/form/settings.js:236
 msgid "Go to a Step"
 msgstr ""
 
@@ -1389,7 +1375,7 @@ msgstr ""
 #: build/789.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/button/settings.js:147
-#: src/blocks/form/settings.js:362
+#: src/blocks/form/settings.js:404
 msgid "Select Step"
 msgstr ""
 
@@ -1406,29 +1392,29 @@ msgstr ""
 #: build/789.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/button/settings.js:169
-#: src/blocks/popup-builder/settings.js:1814
+#: src/blocks/popup-builder/settings.js:1818
 msgid "Cookie Name"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/button/settings.js:170
-#: src/blocks/popup-builder/settings.js:1837
+#: src/blocks/popup-builder/settings.js:1841
 msgid "Enter Cookie Name"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/button/settings.js:175
-#: src/blocks/popup-builder/settings.js:1842
+#: src/blocks/popup-builder/settings.js:1846
 msgid "Cookie Value"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/button/settings.js:176
-#: src/blocks/popup-builder/settings.js:1877
-#: src/blocks/popup-builder/settings.js:1898
+#: src/blocks/popup-builder/settings.js:1881
+#: src/blocks/popup-builder/settings.js:1902
 msgid "Enter Cookie Value"
 msgstr ""
 
@@ -1472,15 +1458,15 @@ msgstr ""
 #: build/789.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/button/settings.js:275
-#: src/blocks/form/settings.js:346
-#: src/blocks/form/settings.js:1094
+#: src/blocks/form/settings.js:388
+#: src/blocks/form/settings.js:1205
 msgid "Button"
 msgstr ""
 
 #: build/789.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/button/settings.js:362
-#: src/blocks/form/settings.js:1356
+#: src/blocks/form/settings.js:1467
 msgid "Icon Size"
 msgstr ""
 
@@ -1488,8 +1474,8 @@ msgstr ""
 #: build/blocks/form/index.js:1
 #: src/blocks/button/settings.js:405
 #: src/blocks/button/settings.js:428
-#: src/blocks/form/settings.js:1280
-#: src/blocks/form/settings.js:1311
+#: src/blocks/form/settings.js:1391
+#: src/blocks/form/settings.js:1422
 msgid "Icon Color"
 msgstr ""
 
@@ -1655,177 +1641,288 @@ msgstr ""
 #: build/891.js:1
 #: build/blocks/form/index.js:1
 #: src/blocks/advanced-image/settings.js:977
-#: src/blocks/form/settings.js:898
+#: src/blocks/form/settings.js:1009
 msgid "Spacing"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
 #: src/admin/analytics/context/provider.js:7
-#: src/admin/subscribers/index.js:31
-#: src/admin/subscribers/index.js:32
+#: src/admin/analytics/context/provider.js:9
+#: src/admin/subscribers/index.js:36
+#: src/admin/subscribers/index.js:37
 msgid "All Campaigns"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:178
+#: src/admin/campaign/index.js:45
+#: src/admin/subscribers/index.js:218
 msgid "Name"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:179
+#: src/admin/subscribers/index.js:219
 msgid "Email"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:43
-#: src/admin/subscribers/index.js:181
+#: src/admin/campaign/index.js:48
+#: src/admin/subscribers/index.js:221
 msgid "Date"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:261
-#: src/admin/subscribers/index.js:274
+#: src/admin/subscribers/index.js:292
+msgid "Filter By"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/subscribers/index.js:304
+#: src/admin/subscribers/index.js:317
 msgid "Export Data"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:291
+#: src/admin/ab-testing/components/Header.js:66
+#: src/admin/subscribers/index.js:334
 msgid "5 / page"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:295
+#: src/admin/ab-testing/components/Header.js:70
+#: src/admin/subscribers/index.js:338
 msgid "10 / page"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:299
+#: src/admin/ab-testing/components/Header.js:74
+#: src/admin/subscribers/index.js:342
 msgid "20 / page"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:303
+#: src/admin/ab-testing/components/Header.js:78
+#: src/admin/subscribers/index.js:346
 msgid "30 / page"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:307
+#: src/admin/ab-testing/components/Header.js:82
+#: src/admin/subscribers/index.js:350
 msgid "50 / page"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:428
-#: src/admin/subscribers/index.js:332
+#: src/admin/campaign/index.js:558
+#: src/admin/subscribers/index.js:377
 msgid "Select All"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:44
-#: src/admin/subscribers/index.js:340
+#: src/admin/ab-testing/components/Details.js:129
+#: src/admin/ab-testing/components/Repeater.js:55
+#: src/admin/ab-testing/components/TableList.js:107
+#: src/admin/campaign/index.js:49
+#: src/admin/subscribers/index.js:385
 msgid "Actions"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:461
-#: src/admin/subscribers/index.js:365
+#: src/admin/campaign/index.js:591
+#: src/admin/subscribers/index.js:410
 msgid "Select Easter"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:371
+#: src/admin/subscribers/index.js:416
 msgid "Upgrade To Pro"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:382
+#: src/admin/subscribers/index.js:424
 msgid "Details"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:390
+#: src/admin/subscribers/index.js:430
 msgid "Upgrade to Pro to see the Subscriber's details."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:564
-#: src/admin/subscribers/index.js:414
-msgid "Bulk Action:"
-msgstr ""
-
-#: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:565
-#: src/admin/subscribers/index.js:415
+#: src/admin/subscribers/index.js:437
+#: src/admin/subscribers/index.js:453
 msgid "Delete"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:568
-#: src/admin/subscribers/index.js:418
-msgid "Page:"
+#: src/admin/subscribers/index.js:452
+msgid "Bulk Action:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:501
+#: src/admin/subscribers/index.js:467
+msgid "No subscriber found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:94
+#: src/admin/campaign/index.js:543
+#: src/admin/subscribers/index.js:468
+msgid "Nothing to show here yet."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/subscribers/index.js:475
+msgid "You don’t have any subscribers yet."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/subscribers/index.js:476
+msgid "Ready to attract high-quality subscribers with ease?"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/subscribers/index.js:482
+msgid "How to Configure Subscriber"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/subscribers/index.js:499
 msgid "Form Details"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:505
+#: src/admin/subscribers/index.js:503
 msgid "Name:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:508
+#: src/admin/subscribers/index.js:506
 msgid "Email:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:518
+#: src/admin/subscribers/index.js:516
 msgid "User Details"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:521
+#: src/admin/subscribers/index.js:519
 msgid "Campaign Name:"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:549
+#: src/admin/subscribers/index.js:565
 msgid "Are you sure to delete this subscriber?"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/subscribers/index.js:550
+#: src/admin/subscribers/index.js:566
 msgid "Deleting this subscriber will remove all associated data."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:664
+#: src/admin/ab-testing/index.js:132
+#: src/admin/campaign/index.js:812
 #: src/admin/integration/index.js:466
 #: src/admin/settings/components/tabs/advanced/index.js:136
-#: src/admin/subscribers/index.js:554
+#: src/admin/subscribers/index.js:570
 msgid "Yes, I'm Sure"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:668
+#: src/admin/ab-testing/components/Test.js:195
+#: src/admin/ab-testing/index.js:136
+#: src/admin/campaign/index.js:816
 #: src/admin/integration/index.js:434
 #: src/admin/integration/index.js:469
 #: src/admin/integration/index.js:558
 #: src/admin/integration/index.js:637
 #: src/admin/settings/components/tabs/advanced/index.js:140
-#: src/admin/subscribers/index.js:558
+#: src/admin/subscribers/index.js:574
 msgid "Cancel"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/analytics/components/LockedContent.js:8
+#: src/admin/analytics/components/EmptyCard.js:12
+msgid "No data available"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Conversion.js:154
+msgid "Statistics"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:23
+msgid "Views "
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:38
+msgid "Conversions "
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:53
+msgid "Conversion rate"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:65
+msgid "Number of total views of campaigns by visitors"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:68
+msgid "Number of total converted visitor from campaigns"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Header.js:71
+msgid "The percentage of views that turned into conversions."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Device.js:129
+msgid "Devices"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Referrer.js:60
+msgid "Top Referres"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Referrer.js:68
+msgid "Url"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:127
+#: src/admin/analytics/components/Campaign.js:76
+#: src/admin/analytics/components/Referrer.js:69
+msgid "Conversions"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/LockedContent.js:9
+#: src/admin/analytics/components/Referrer.js:79
 msgid "This feature is available in Pro version"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/analytics/components/Header.js:21
-msgid "Select Campaign"
+#: src/admin/analytics/components/Campaign.js:67
+msgid "Top Campaigns"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Country.js:77
+msgid "Countries"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/analytics/components/Browser.js:150
+msgid "Browsers"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
@@ -1849,6 +1946,7 @@ msgid "to unlock Advanced features!"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:207
 #: src/admin/integration/components/ProModalNotice.js:17
 msgid "Upgrade to Pro"
 msgstr ""
@@ -1856,7 +1954,7 @@ msgstr ""
 #: build/admin/dashboard/index.js:1
 #: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:6
-#: src/blocks/form/settings.js:561
+#: src/blocks/form/settings.js:611
 msgid "MailChimp"
 msgstr ""
 
@@ -1878,8 +1976,8 @@ msgstr ""
 #: build/admin/dashboard/index.js:1
 #: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:30
-#: src/blocks/form/settings.js:513
-#: src/blocks/form/settings.js:620
+#: src/blocks/form/settings.js:555
+#: src/blocks/form/settings.js:670
 msgid "Active Campaign"
 msgstr ""
 
@@ -1891,8 +1989,8 @@ msgstr ""
 #: build/admin/dashboard/index.js:1
 #: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:43
-#: src/blocks/form/settings.js:517
-#: src/blocks/form/settings.js:653
+#: src/blocks/form/settings.js:559
+#: src/blocks/form/settings.js:703
 msgid "Zapier"
 msgstr ""
 
@@ -1914,8 +2012,8 @@ msgstr ""
 #: build/admin/dashboard/index.js:1
 #: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:67
-#: src/blocks/form/settings.js:525
-#: src/blocks/form/settings.js:712
+#: src/blocks/form/settings.js:567
+#: src/blocks/form/settings.js:762
 msgid "Pabbly"
 msgstr ""
 
@@ -1927,8 +2025,8 @@ msgstr ""
 #: build/admin/dashboard/index.js:1
 #: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:79
-#: src/blocks/form/settings.js:529
-#: src/blocks/form/settings.js:736
+#: src/blocks/form/settings.js:571
+#: src/blocks/form/settings.js:786
 msgid "AWeber"
 msgstr ""
 
@@ -1958,12 +2056,38 @@ msgid "Automate your email campaign and expand your reach with Mailer Lite integ
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
+#: build/blocks/form/index.js:1
 #: src/admin/integration/components/Lists.js:117
-msgid "Mail Poet"
+#: src/blocks/form/settings.js:583
+#: src/blocks/form/settings.js:858
+msgid "ConvertKit"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
 #: src/admin/integration/components/Lists.js:118
+msgid "Automate your email campaign and expand your reach with ConvertKit integration."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/blocks/form/index.js:1
+#: src/admin/integration/components/Lists.js:130
+#: src/blocks/form/settings.js:587
+#: src/blocks/form/settings.js:895
+msgid "Webhook"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/integration/components/Lists.js:131
+msgid "Send data to a custom webhook URL when the form is submitted."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/integration/components/Lists.js:142
+msgid "Mail Poet"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/integration/components/Lists.js:143
 msgid "Create, send, and automate email campaigns with MailPoet integration."
 msgstr ""
 
@@ -1998,6 +2122,7 @@ msgid "This action will interrupt all the active campaigns relying on it."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:171
 #: src/admin/integration/index.js:506
 msgid "Edit"
 msgstr ""
@@ -2033,33 +2158,374 @@ msgid "Deleted data will not appear on the Analytics page."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:38
-msgid "Type"
+#: src/admin/campaign/components/Lists.js:5
+msgid "You don’t have any active PopupKit."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:42
-msgid "Author"
+#: src/admin/campaign/components/Lists.js:6
+msgid "Create a PopupKit and start your first campaign today."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:339
+#: src/admin/campaign/components/Lists.js:10
+msgid "No inactive campaigns at the moment."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/components/Lists.js:11
+msgid "Your active campaigns will appear here when deactivated."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/components/Lists.js:15
+msgid "No scheduled PopupKits found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/components/Lists.js:16
+msgid "Set a date and time to make your campaigns go live seamlessly."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/components/Lists.js:20
+msgid "Your trash is currently empty."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/components/Lists.js:21
+msgid "All deleted items appear here. You can restore them or remove them permanently."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Header.js:41
+#: src/admin/campaign/index.js:501
+#: src/admin/dashboard/components/SearchInput.js:14
+msgid "Search..."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/utils/index.js:20
+msgid "(Copy)"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:19
+#: src/admin/campaign/index.js:46
+msgid "Status"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:47
+msgid "Stats"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:510
 msgid "Add New Campaign"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:342
-msgid "Choose From Templates"
+#: src/admin/campaign/index.js:542
+msgid "No campaigns found."
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:659
+#: src/admin/campaign/index.js:730
+msgid "Restore"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:734
+msgid "Delete Permanently"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:739
+msgid "Move to Trash"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:747
+msgid "Choose Action"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:756
+msgid "Apply"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:773
+msgid "You haven’t created any campaigns yet!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:774
+msgid "Grow your list, boost sales, and get more leads with your first PopupKit campaign today!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:781
+msgid "Create Your First Campaign"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:787
+msgid "Get started by creating your first campaign"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/campaign/index.js:807
 msgid "Are you sure to delete this Campaign?"
 msgstr ""
 
 #: build/admin/dashboard/index.js:1
-#: src/admin/campaign/index.js:660
+#: src/admin/campaign/index.js:808
 msgid "Deleting this Campaign will remove all associated data."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Repeater.js:54
+msgid "Variants"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Repeater.js:98
+msgid "Duplicate Campaign"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Repeater.js:108
+msgid "Delete Variant"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Repeater.js:124
+msgid "Add Variant"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/RadioGroup.js:16
+msgid "Select winner manually or automatically"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:110
+msgid "Create an A/B Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:110
+msgid "Edit A/B Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:112
+msgid "A/B Testing Explained"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:123
+msgid "Enable Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:129
+msgid "Test Name"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:130
+msgid "My A/B Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:145
+msgid "Add Campaign"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:153
+msgid "Winner Selection"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:172
+msgid "Automated Winner Selection Parameter"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:179
+msgid "Test Duration (Days)"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:188
+msgid "You don’t have a Pro license yet. Upgrade today!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:59
+msgid "Test name is required"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:63
+msgid "At least two variants are required"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Test.js:67
+msgid "All variants must have a selected campaign"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:18
+msgid "Test Title"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:20
+msgid "Winner Selection Type"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:21
+msgid "Duration"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Header.js:23
+#: src/admin/ab-testing/components/TableList.js:25
+msgid "Inactive"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Header.js:18
+#: src/admin/ab-testing/components/TableList.js:26
+msgid "Active"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Header.js:28
+#: src/admin/ab-testing/components/TableList.js:27
+msgid "Ended"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:76
+msgid "No active A/B tests found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:77
+msgid "You have no active A/B tests at the moment. Create a new test to get started."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:80
+msgid "No inactive A/B tests found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:81
+msgid "You have no inactive A/B tests at the moment."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:84
+msgid "No ended A/B tests found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:85
+msgid "You have no ended A/B tests at the moment."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/TableList.js:93
+msgid "No A/B tests found."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:125
+msgid "Variant"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:126
+msgid "Views"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:128
+msgid "Conversion Rate"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:146
+msgid "Winner"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Details.js:159
+msgid "Select Winner"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Empty.js:14
+msgid "You haven’t created any A/B tests yet!"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Empty.js:16
+msgid "Start creating A/B tests to eliminate guesswork and focus on what drives the highest conversions."
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Empty.js:28
+msgid "Create Your First A/B Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: build/blocks/popup-builder/index.js:1
+#: src/admin/ab-testing/components/Header.js:13
+#: src/blocks/popup-builder/settings.js:633
+#: src/blocks/popup-builder/settings.js:656
+#: src/blocks/popup-builder/settings.js:692
+#: src/blocks/popup-builder/settings.js:715
+#: src/blocks/popup-builder/settings.js:739
+#: src/blocks/popup-builder/settings.js:796
+#: src/blocks/popup-builder/settings.js:820
+#: src/blocks/popup-builder/settings.js:931
+#: src/blocks/popup-builder/settings.js:955
+#: src/blocks/popup-builder/settings.js:978
+#: src/blocks/popup-builder/settings.js:1001
+#: src/blocks/popup-builder/settings.js:1024
+#: src/blocks/popup-builder/settings.js:1047
+#: src/blocks/popup-builder/settings.js:1070
+#: src/blocks/popup-builder/settings.js:1093
+#: src/blocks/popup-builder/settings.js:1281
+#: src/blocks/popup-builder/settings.js:1295
+#: src/blocks/popup-builder/settings.js:1308
+#: src/blocks/popup-builder/settings.js:1321
+msgid "All"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/components/Header.js:57
+msgid "Create A/B Test"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/index.js:127
+msgid "Are you sure to delete this AB Test?"
+msgstr ""
+
+#: build/admin/dashboard/index.js:1
+#: src/admin/ab-testing/index.js:128
+msgid "Deleting this AB Test will remove all associated data."
 msgstr ""
 
 #: build/admin/onboard/index.js:1
@@ -2074,7 +2540,7 @@ msgstr ""
 
 #: build/admin/onboard/index.js:1
 #: src/onboard/pages/SignUp.js:41
-msgid "Signup to join over 3,20,000+ founders, marketers and developers in learning the best uses of WordPress"
+msgid "Sign Up and Join a Thriving Community of Top Marketers, Developers, and Creators! ✨"
 msgstr ""
 
 #: build/admin/onboard/index.js:1
@@ -2290,278 +2756,281 @@ msgid "Add New Account"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:171
+#: src/blocks/form/settings.js:213
 msgid "Redirect to Url"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:172
+#: src/blocks/form/settings.js:214
 msgid "Open Email Client"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:173
+#: src/blocks/form/settings.js:215
 msgid "Click to Call"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:174
+#: src/blocks/form/settings.js:216
 msgid "Copy Text"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:175
+#: src/blocks/form/settings.js:217
 msgid "Close Campaign"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:176
+#: src/blocks/form/settings.js:218
 msgid "Reload The Page"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:177
+#: src/blocks/form/settings.js:219
 msgid "Open in a New Window"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:226
+#: src/blocks/form/settings.js:268
 msgid "Form Fields"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:263
+#: src/blocks/form/settings.js:305
 msgid "Required?"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:281
+#: src/blocks/form/settings.js:323
 msgid "Rows"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:292
+#: src/blocks/form/settings.js:334
 msgid "Field Width"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:304
+#: src/blocks/form/settings.js:346
 msgid "Show Icon"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:333
+#: src/blocks/form/settings.js:375
 msgid "Show Label"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:339
+#: src/blocks/form/settings.js:381
 msgid "Required Mark"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:348
+#: src/blocks/form/settings.js:390
 msgid "After Submit Action"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:371
+#: src/blocks/form/settings.js:413
 msgid "Redirect URL"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:380
+#: src/blocks/form/settings.js:422
 msgid "Email Address"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:390
+#: src/blocks/form/settings.js:432
 msgid "Phone Number"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:400
+#: src/blocks/form/settings.js:442
 msgid "Text to Copy"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:409
+#: src/blocks/form/settings.js:451
 msgid "New Window URL"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:418
+#: src/blocks/form/settings.js:460
 msgid "Close Campaign?"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:424
+#: src/blocks/form/settings.js:466
 msgid "Delay time (s) to close campaign"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:431
+#: src/blocks/form/settings.js:473
 msgid "Conversion tracking?"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:438
+#: src/blocks/form/settings.js:480
 msgid "Button Width"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:448
+#: src/blocks/form/settings.js:490
 msgid "Use Icon"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:460
+#: src/blocks/form/settings.js:502
 msgid "Icon Position"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:491
+#: src/blocks/form/settings.js:533
 msgid "After Submission Message"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:501
+#: src/blocks/form/settings.js:543
 msgid "Select Integrations"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:505
+#: src/blocks/form/settings.js:547
 msgid "Mailchimp"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:509
-#: src/blocks/form/settings.js:598
+#: src/blocks/form/settings.js:551
+#: src/blocks/form/settings.js:648
 msgid "Fluent CRM"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:521
-#: src/blocks/form/settings.js:677
+#: src/blocks/form/settings.js:563
+#: src/blocks/form/settings.js:727
 msgid "Hubspot"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:533
-#: src/blocks/form/settings.js:760
+#: src/blocks/form/settings.js:575
+#: src/blocks/form/settings.js:810
 msgid "Zoho"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:537
-#: src/blocks/form/settings.js:784
+#: src/blocks/form/settings.js:579
+#: src/blocks/form/settings.js:834
 msgid "Mailerlite"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:547
+#: src/blocks/form/settings.js:597
 msgid "Add Integrations"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:551
+#: src/blocks/form/settings.js:601
 msgid "Add and Unlock more integrations with PopupKit Pro"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:563
-#: src/blocks/form/settings.js:600
-#: src/blocks/form/settings.js:622
-#: src/blocks/form/settings.js:655
-#: src/blocks/form/settings.js:679
-#: src/blocks/form/settings.js:714
-#: src/blocks/form/settings.js:738
-#: src/blocks/form/settings.js:762
-#: src/blocks/form/settings.js:786
+#: src/blocks/form/settings.js:613
+#: src/blocks/form/settings.js:650
+#: src/blocks/form/settings.js:672
+#: src/blocks/form/settings.js:705
+#: src/blocks/form/settings.js:729
+#: src/blocks/form/settings.js:764
+#: src/blocks/form/settings.js:788
+#: src/blocks/form/settings.js:812
+#: src/blocks/form/settings.js:836
+#: src/blocks/form/settings.js:860
+#: src/blocks/form/settings.js:897
 msgid "Provider Account"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:577
-#: src/blocks/form/settings.js:636
+#: src/blocks/form/settings.js:627
+#: src/blocks/form/settings.js:686
+#: src/blocks/form/settings.js:878
 msgid "Provider Lists"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:584
+#: src/blocks/form/settings.js:634
 msgid "Double Opt-in"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:811
+#: src/blocks/form/settings.js:922
 msgid "Form"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:855
+#: src/blocks/form/settings.js:966
 msgid "Columns Gap"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:867
+#: src/blocks/form/settings.js:978
 msgid "Rows Gap"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:880
+#: src/blocks/form/settings.js:991
 msgid "Label"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:887
+#: src/blocks/form/settings.js:998
 msgid "label Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:892
+#: src/blocks/form/settings.js:1003
 msgid "Mark Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:911
+#: src/blocks/form/settings.js:1022
 msgid "Field"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:931
+#: src/blocks/form/settings.js:1042
 msgid "Focus"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:951
-#: src/blocks/form/settings.js:989
-#: src/blocks/form/settings.js:1027
+#: src/blocks/form/settings.js:1062
+#: src/blocks/form/settings.js:1100
+#: src/blocks/form/settings.js:1138
 msgid "Placeholder Color"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1097
+#: src/blocks/form/settings.js:1208
 msgid "Use Position"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1147
+#: src/blocks/form/settings.js:1258
 msgid "Horizontal Orientation"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1167
-#: src/blocks/form/settings.js:1211
+#: src/blocks/form/settings.js:1278
+#: src/blocks/form/settings.js:1322
 msgid "Offset"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1191
+#: src/blocks/form/settings.js:1302
 msgid "Vertical Orientation"
 msgstr ""
 
 #: build/blocks/form/index.js:1
-#: src/blocks/form/settings.js:1368
+#: src/blocks/form/settings.js:1479
 msgid "Submission Message"
 msgstr ""
 
@@ -3213,968 +3682,945 @@ msgid "Add Group"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:229
+#: src/blocks/popup-builder/settings.js:233
 msgid "Display Options"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:231
+#: src/blocks/popup-builder/settings.js:235
 msgid "Campaign Type"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:234
+#: src/blocks/popup-builder/settings.js:238
 msgid "Popup"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:238
+#: src/blocks/popup-builder/settings.js:242
 msgid "Floating Bar"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:242
+#: src/blocks/popup-builder/settings.js:246
 msgid "Slide-In"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:246
+#: src/blocks/popup-builder/settings.js:250
 msgid "Full Screen"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:250
+#: src/blocks/popup-builder/settings.js:254
 msgid "Inline (Upcoming)"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:267
+#: src/blocks/popup-builder/settings.js:271
 msgid "Open Event"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:281
+#: src/blocks/popup-builder/settings.js:285
 msgid "Assign an event to open the popup."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:286
+#: src/blocks/popup-builder/settings.js:290
 msgid "Open Delay (s)"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:304
+#: src/blocks/popup-builder/settings.js:308
 msgid "User Inactivity Time (s)"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:322
+#: src/blocks/popup-builder/settings.js:326
 msgid "Page Scroll Progress (%)"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:341
+#: src/blocks/popup-builder/settings.js:345
 msgid "Selector Class"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:357
+#: src/blocks/popup-builder/settings.js:361
 msgid "Number of Clicks"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:370
+#: src/blocks/popup-builder/settings.js:374
 msgid "Entrance Animation"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:386
+#: src/blocks/popup-builder/settings.js:390
 msgid "Exit Animation"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:402
+#: src/blocks/popup-builder/settings.js:406
 msgid "Animation Duration (s)"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:420
-#: src/blocks/popup-builder/settings.js:2601
+#: src/blocks/popup-builder/settings.js:424
+#: src/blocks/popup-builder/settings.js:2605
 msgid "Close Button"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:433
-#: src/blocks/popup-builder/settings.js:447
+#: src/blocks/popup-builder/settings.js:437
+#: src/blocks/popup-builder/settings.js:451
 msgid "Close on Clicking outside"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:451
-#: src/blocks/popup-builder/settings.js:1547
-#: src/blocks/popup-builder/settings.js:1691
-#: src/blocks/popup-builder/settings.js:2010
+#: src/blocks/popup-builder/settings.js:455
+#: src/blocks/popup-builder/settings.js:1551
+#: src/blocks/popup-builder/settings.js:1695
+#: src/blocks/popup-builder/settings.js:2014
 msgid "Enjoy this feature and also more exclusive features with PopupKit Pro."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:476
+#: src/blocks/popup-builder/settings.js:480
 msgid "Prevent Background Scroll"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:492
-#: src/blocks/popup-builder/settings.js:506
+#: src/blocks/popup-builder/settings.js:496
+#: src/blocks/popup-builder/settings.js:510
 msgid "Hide PopupKit Badge"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:510
+#: src/blocks/popup-builder/settings.js:514
 msgid "Hide PopupKit Badge and enjoy more exclusive features with PopupKit Pro."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:520
+#: src/blocks/popup-builder/settings.js:524
 msgid "Display Conditions"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:537
+#: src/blocks/popup-builder/settings.js:541
 msgid "Add Condition"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:546
+#: src/blocks/popup-builder/settings.js:550
 msgid "Include"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:553
+#: src/blocks/popup-builder/settings.js:557
 msgid "Exclude"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:587
+#: src/blocks/popup-builder/settings.js:591
 msgid "Select Singular"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:599
-#: src/blocks/popup-builder/settings.js:604
+#: src/blocks/popup-builder/settings.js:603
+#: src/blocks/popup-builder/settings.js:608
 msgid "Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:601
+#: src/blocks/popup-builder/settings.js:605
 msgid "Front Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:607
+#: src/blocks/popup-builder/settings.js:611
 msgid "Child Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:610
+#: src/blocks/popup-builder/settings.js:614
 msgid "Page Template"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:613
+#: src/blocks/popup-builder/settings.js:617
 msgid "404 Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:616
-#: src/blocks/popup-builder/settings.js:782
+#: src/blocks/popup-builder/settings.js:620
+#: src/blocks/popup-builder/settings.js:786
 msgid "Post"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:618
+#: src/blocks/popup-builder/settings.js:622
 msgid "Posts"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:621
+#: src/blocks/popup-builder/settings.js:625
 msgid "In Post categories"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:624
+#: src/blocks/popup-builder/settings.js:628
 msgid "In Post tags"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:629
-#: src/blocks/popup-builder/settings.js:652
-#: src/blocks/popup-builder/settings.js:688
-#: src/blocks/popup-builder/settings.js:711
-#: src/blocks/popup-builder/settings.js:735
-#: src/blocks/popup-builder/settings.js:792
-#: src/blocks/popup-builder/settings.js:816
-#: src/blocks/popup-builder/settings.js:927
-#: src/blocks/popup-builder/settings.js:951
-#: src/blocks/popup-builder/settings.js:974
-#: src/blocks/popup-builder/settings.js:997
-#: src/blocks/popup-builder/settings.js:1020
-#: src/blocks/popup-builder/settings.js:1043
-#: src/blocks/popup-builder/settings.js:1066
-#: src/blocks/popup-builder/settings.js:1089
-#: src/blocks/popup-builder/settings.js:1277
-#: src/blocks/popup-builder/settings.js:1291
-#: src/blocks/popup-builder/settings.js:1304
-#: src/blocks/popup-builder/settings.js:1317
-msgid "All"
-msgstr ""
-
-#: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:633
+#: src/blocks/popup-builder/settings.js:637
 msgid "Select Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:653
+#: src/blocks/popup-builder/settings.js:657
 msgid "Select Child Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:669
+#: src/blocks/popup-builder/settings.js:673
 msgid "Select Template"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:692
+#: src/blocks/popup-builder/settings.js:696
 msgid "Select Post"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:715
-#: src/blocks/popup-builder/settings.js:820
+#: src/blocks/popup-builder/settings.js:719
+#: src/blocks/popup-builder/settings.js:824
 msgid "Select Category"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:739
-#: src/blocks/popup-builder/settings.js:796
+#: src/blocks/popup-builder/settings.js:743
+#: src/blocks/popup-builder/settings.js:800
 msgid "Select Tag"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:759
+#: src/blocks/popup-builder/settings.js:763
 msgid "Select Archive"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:771
+#: src/blocks/popup-builder/settings.js:775
 msgid "All Archives"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:774
+#: src/blocks/popup-builder/settings.js:778
 msgid "Date Archives"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:777
+#: src/blocks/popup-builder/settings.js:781
 msgid "Author Archives"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:780
-#: src/blocks/popup-builder/settings.js:882
+#: src/blocks/popup-builder/settings.js:784
+#: src/blocks/popup-builder/settings.js:886
 msgid "Search Results"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:784
+#: src/blocks/popup-builder/settings.js:788
 msgid "Post categories"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:787
+#: src/blocks/popup-builder/settings.js:791
 msgid "Post tags"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:840
+#: src/blocks/popup-builder/settings.js:844
 msgid "Select Author"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:860
+#: src/blocks/popup-builder/settings.js:864
 msgid "Select WooCommerce"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:872
+#: src/blocks/popup-builder/settings.js:876
 msgid "Entire Shop"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:874
-#: src/blocks/popup-builder/settings.js:876
+#: src/blocks/popup-builder/settings.js:878
+#: src/blocks/popup-builder/settings.js:880
 msgid "Product Archive"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:879
+#: src/blocks/popup-builder/settings.js:883
 msgid "Shop Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:885
+#: src/blocks/popup-builder/settings.js:889
 msgid "Brands"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:888
+#: src/blocks/popup-builder/settings.js:892
 msgid "Product Categories"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:891
+#: src/blocks/popup-builder/settings.js:895
 msgid "Product Tags"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:894
-#: src/blocks/popup-builder/settings.js:896
+#: src/blocks/popup-builder/settings.js:898
+#: src/blocks/popup-builder/settings.js:900
 msgid "Products"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:899
+#: src/blocks/popup-builder/settings.js:903
 msgid "In Brands"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:902
+#: src/blocks/popup-builder/settings.js:906
 msgid "In Category"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:905
+#: src/blocks/popup-builder/settings.js:909
 msgid "In Tag"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:908
+#: src/blocks/popup-builder/settings.js:912
 msgid "Cart"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:910
+#: src/blocks/popup-builder/settings.js:914
 msgid "Cart Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:913
+#: src/blocks/popup-builder/settings.js:917
 msgid "Thank You Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:916
+#: src/blocks/popup-builder/settings.js:920
 msgid "Products in Cart"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:919
+#: src/blocks/popup-builder/settings.js:923
 msgid "Number of Products in Cart"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:922
-#: src/blocks/popup-builder/settings.js:1270
+#: src/blocks/popup-builder/settings.js:926
+#: src/blocks/popup-builder/settings.js:1274
 msgid "Total Cart Price"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:931
-#: src/blocks/popup-builder/settings.js:1093
+#: src/blocks/popup-builder/settings.js:935
+#: src/blocks/popup-builder/settings.js:1097
 msgid "Select Products"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:955
-#: src/blocks/popup-builder/settings.js:978
+#: src/blocks/popup-builder/settings.js:959
+#: src/blocks/popup-builder/settings.js:982
 msgid "Select Brands"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1001
-#: src/blocks/popup-builder/settings.js:1024
-#: src/blocks/popup-builder/settings.js:1292
+#: src/blocks/popup-builder/settings.js:1005
+#: src/blocks/popup-builder/settings.js:1028
+#: src/blocks/popup-builder/settings.js:1296
 msgid "Select Categories"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1047
-#: src/blocks/popup-builder/settings.js:1070
-#: src/blocks/popup-builder/settings.js:1305
+#: src/blocks/popup-builder/settings.js:1051
+#: src/blocks/popup-builder/settings.js:1074
+#: src/blocks/popup-builder/settings.js:1309
 msgid "Select Tags"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1113
-#: src/blocks/popup-builder/settings.js:1166
-#: src/blocks/popup-builder/settings.js:1331
-#: src/blocks/popup-builder/settings.js:1359
+#: src/blocks/popup-builder/settings.js:1117
+#: src/blocks/popup-builder/settings.js:1170
+#: src/blocks/popup-builder/settings.js:1335
+#: src/blocks/popup-builder/settings.js:1363
 msgid "Select Condition"
-msgstr ""
-
-#: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1131
-#: src/blocks/popup-builder/settings.js:1184
-#: src/blocks/popup-builder/settings.js:1339
-#: src/blocks/popup-builder/settings.js:1367
-msgid "Less than"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/popup-builder/settings.js:1135
 #: src/blocks/popup-builder/settings.js:1188
-#: src/blocks/popup-builder/settings.js:1340
-#: src/blocks/popup-builder/settings.js:1368
-msgid "Greater than"
+#: src/blocks/popup-builder/settings.js:1343
+#: src/blocks/popup-builder/settings.js:1371
+msgid "Less than"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/popup-builder/settings.js:1139
 #: src/blocks/popup-builder/settings.js:1192
-#: src/blocks/popup-builder/settings.js:1341
-#: src/blocks/popup-builder/settings.js:1369
-msgid "Equal to"
+#: src/blocks/popup-builder/settings.js:1344
+#: src/blocks/popup-builder/settings.js:1372
+msgid "Greater than"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/popup-builder/settings.js:1143
 #: src/blocks/popup-builder/settings.js:1196
-#: src/blocks/popup-builder/settings.js:1342
-#: src/blocks/popup-builder/settings.js:1370
+#: src/blocks/popup-builder/settings.js:1345
+#: src/blocks/popup-builder/settings.js:1373
+msgid "Equal to"
+msgstr ""
+
+#: build/blocks/popup-builder/index.js:1
+#: src/blocks/popup-builder/settings.js:1147
+#: src/blocks/popup-builder/settings.js:1200
+#: src/blocks/popup-builder/settings.js:1346
+#: src/blocks/popup-builder/settings.js:1374
 msgid "Not equal to"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1149
+#: src/blocks/popup-builder/settings.js:1153
 msgid "Number of Products"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1202
+#: src/blocks/popup-builder/settings.js:1206
 msgid "Cart price"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1220
+#: src/blocks/popup-builder/settings.js:1224
 msgid "Select Easy Digital Downloads"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1232
+#: src/blocks/popup-builder/settings.js:1236
 msgid "Entire EDD Shop"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1234
+#: src/blocks/popup-builder/settings.js:1238
 msgid "Download Archives"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1236
+#: src/blocks/popup-builder/settings.js:1240
 msgid "Download Archive"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1239
+#: src/blocks/popup-builder/settings.js:1243
 msgid "Download Categories"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1242
+#: src/blocks/popup-builder/settings.js:1246
 msgid "Download Tags"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1245
+#: src/blocks/popup-builder/settings.js:1249
 msgid "Downloads"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1247
+#: src/blocks/popup-builder/settings.js:1251
 msgid "In Downloads"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1250
+#: src/blocks/popup-builder/settings.js:1254
 msgid "Single Page In Category"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1253
+#: src/blocks/popup-builder/settings.js:1257
 msgid "Single Page In Tag"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1256
+#: src/blocks/popup-builder/settings.js:1260
 msgid "Cart & Checkout"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1258
+#: src/blocks/popup-builder/settings.js:1262
 msgid "Checkout Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1261
+#: src/blocks/popup-builder/settings.js:1265
 msgid "Success/Thank You Page"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1264
+#: src/blocks/popup-builder/settings.js:1268
 msgid "Downloads in Cart"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1267
+#: src/blocks/popup-builder/settings.js:1271
 msgid "Number of Downloads in Cart"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1278
-#: src/blocks/popup-builder/settings.js:1318
+#: src/blocks/popup-builder/settings.js:1282
+#: src/blocks/popup-builder/settings.js:1322
 msgid "Select Downloads"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1346
+#: src/blocks/popup-builder/settings.js:1350
 msgid "Number of Downloads"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1374
+#: src/blocks/popup-builder/settings.js:1378
 msgid "Cart Price"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1386
+#: src/blocks/popup-builder/settings.js:1390
 msgid "Select URL Condition"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1400
-#: src/blocks/popup-builder/settings.js:1817
-#: src/blocks/popup-builder/settings.js:1845
+#: src/blocks/popup-builder/settings.js:1404
+#: src/blocks/popup-builder/settings.js:1821
+#: src/blocks/popup-builder/settings.js:1849
 msgid "Contains"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1404
+#: src/blocks/popup-builder/settings.js:1408
 msgid "Not Contains"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1408
+#: src/blocks/popup-builder/settings.js:1412
 msgid "Starts with"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1412
+#: src/blocks/popup-builder/settings.js:1416
 msgid "Ends with"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1416
-#: src/blocks/popup-builder/settings.js:1829
-#: src/blocks/popup-builder/settings.js:1857
+#: src/blocks/popup-builder/settings.js:1420
+#: src/blocks/popup-builder/settings.js:1833
+#: src/blocks/popup-builder/settings.js:1861
 msgid "Equal To"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1420
+#: src/blocks/popup-builder/settings.js:1424
 msgid "Not equal To"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1426
+#: src/blocks/popup-builder/settings.js:1430
 msgid "URL Value"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1428
+#: src/blocks/popup-builder/settings.js:1432
 msgid "Enter URL"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1451
+#: src/blocks/popup-builder/settings.js:1455
 msgid "Device Visibility"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1453
+#: src/blocks/popup-builder/settings.js:1457
 msgid "Desktop"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1458
+#: src/blocks/popup-builder/settings.js:1462
 msgid "Tablet"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1463
+#: src/blocks/popup-builder/settings.js:1467
 msgid "Mobile"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1469
+#: src/blocks/popup-builder/settings.js:1473
 msgid "Schedule Date & Time"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1472
-#: src/blocks/popup-builder/settings.js:1543
+#: src/blocks/popup-builder/settings.js:1476
+#: src/blocks/popup-builder/settings.js:1547
 msgid "Enable Scheduling"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1487
+#: src/blocks/popup-builder/settings.js:1491
 msgid "Timezone"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1508
+#: src/blocks/popup-builder/settings.js:1512
 msgid "If the site time zone is not set, UTC (Coordinated Universal Time) will be used as the default."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1512
+#: src/blocks/popup-builder/settings.js:1516
 msgid "Start Date & Time"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1532
+#: src/blocks/popup-builder/settings.js:1536
 msgid "End Date & Time"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1557
+#: src/blocks/popup-builder/settings.js:1561
 msgid "Frequency Settings"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1559
+#: src/blocks/popup-builder/settings.js:1563
 msgid "Display to visitors"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1572
-#: src/blocks/popup-builder/settings.js:1584
+#: src/blocks/popup-builder/settings.js:1576
+#: src/blocks/popup-builder/settings.js:1588
 msgid "Day Count"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1579
+#: src/blocks/popup-builder/settings.js:1583
 msgid "The number of days since a New visitor last accessed your site."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1591
+#: src/blocks/popup-builder/settings.js:1595
 msgid "The number of days since a Returning  visitor last accessed your site."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1597
+#: src/blocks/popup-builder/settings.js:1601
 msgid "Display Frequency"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1611
+#: src/blocks/popup-builder/settings.js:1615
 msgid "Display popup once per 30-minute session (just like Google Analytics definition)."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1616
+#: src/blocks/popup-builder/settings.js:1620
 msgid "Days"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1632
+#: src/blocks/popup-builder/settings.js:1636
 msgid "Visits"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1648
+#: src/blocks/popup-builder/settings.js:1652
 msgid "Don't Show Popup"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1651
+#: src/blocks/popup-builder/settings.js:1655
 msgid "To converted visitor"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1662
+#: src/blocks/popup-builder/settings.js:1666
 msgid "After closes the campaign"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1670
-#: src/blocks/popup-builder/settings.js:1687
+#: src/blocks/popup-builder/settings.js:1674
+#: src/blocks/popup-builder/settings.js:1691
 msgid "After certain views"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1676
+#: src/blocks/popup-builder/settings.js:1680
 msgid "Views Count"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1700
-#: src/blocks/popup-builder/settings.js:1779
+#: src/blocks/popup-builder/settings.js:1704
+#: src/blocks/popup-builder/settings.js:1783
 msgid "Geolocation Target"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1711
+#: src/blocks/popup-builder/settings.js:1715
 msgid "Condition"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1714
+#: src/blocks/popup-builder/settings.js:1718
 msgid "is"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1718
+#: src/blocks/popup-builder/settings.js:1722
 msgid "is not"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1722
+#: src/blocks/popup-builder/settings.js:1726
 msgid "is in the European Union"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1726
+#: src/blocks/popup-builder/settings.js:1730
 msgid "is not in the European Union"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1734
+#: src/blocks/popup-builder/settings.js:1738
 msgid "location:"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1735
+#: src/blocks/popup-builder/settings.js:1739
 msgid "Once you have entered the location, click the Validate button to verify it."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1736
+#: src/blocks/popup-builder/settings.js:1740
 msgid "Enter location"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1775
+#: src/blocks/popup-builder/settings.js:1779
 msgid "Add Location"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1780
+#: src/blocks/popup-builder/settings.js:1784
 msgid "Add geolocation to target specific area visitors with PopupKit Pro."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1789
-#: src/blocks/popup-builder/settings.js:1926
+#: src/blocks/popup-builder/settings.js:1793
+#: src/blocks/popup-builder/settings.js:1930
 msgid "Cookie Targeting"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1795
-#: src/blocks/popup-builder/settings.js:1922
+#: src/blocks/popup-builder/settings.js:1799
+#: src/blocks/popup-builder/settings.js:1926
 msgid "Add Cookie"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1799
+#: src/blocks/popup-builder/settings.js:1803
 msgid "Show Condition"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1802
+#: src/blocks/popup-builder/settings.js:1806
 msgid "Show Popup"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1806
+#: src/blocks/popup-builder/settings.js:1810
 msgid "Don't show popup"
-msgstr ""
-
-#: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1821
-#: src/blocks/popup-builder/settings.js:1849
-msgid "Starts With"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
 #: src/blocks/popup-builder/settings.js:1825
 #: src/blocks/popup-builder/settings.js:1853
+msgid "Starts With"
+msgstr ""
+
+#: build/blocks/popup-builder/index.js:1
+#: src/blocks/popup-builder/settings.js:1829
+#: src/blocks/popup-builder/settings.js:1857
 msgid "Ends With"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1861
+#: src/blocks/popup-builder/settings.js:1865
 msgid "Greater Than"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1865
+#: src/blocks/popup-builder/settings.js:1869
 msgid "Less Than"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1869
+#: src/blocks/popup-builder/settings.js:1873
 msgid "Any value"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1927
+#: src/blocks/popup-builder/settings.js:1931
 msgid "Add cookie targeting feature with PopupKit Pro."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1936
+#: src/blocks/popup-builder/settings.js:1940
 msgid "IP Blocking"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1938
+#: src/blocks/popup-builder/settings.js:1942
 msgid "Enable IP Blocking"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1946
+#: src/blocks/popup-builder/settings.js:1950
 msgid "Blocked IP Ranges"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1953
+#: src/blocks/popup-builder/settings.js:1957
 msgid "Add IP Range"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1958
+#: src/blocks/popup-builder/settings.js:1962
 msgid "From:"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1959
-#: src/blocks/popup-builder/settings.js:1965
+#: src/blocks/popup-builder/settings.js:1963
+#: src/blocks/popup-builder/settings.js:1969
 msgid "Enter IP Range"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1964
+#: src/blocks/popup-builder/settings.js:1968
 msgid "To:"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1970
+#: src/blocks/popup-builder/settings.js:1974
 msgid "Blocked Specific IPs"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1978
+#: src/blocks/popup-builder/settings.js:1982
 msgid "Add Specific IPs"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1983
+#: src/blocks/popup-builder/settings.js:1987
 msgid "IP Address:"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1984
+#: src/blocks/popup-builder/settings.js:1988
 msgid "Enter IP Address"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1993
+#: src/blocks/popup-builder/settings.js:1997
 msgid "Adblock Detection"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1996
-#: src/blocks/popup-builder/settings.js:2006
+#: src/blocks/popup-builder/settings.js:2000
+#: src/blocks/popup-builder/settings.js:2010
 msgid "Enable Adblock Detection"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:1998
+#: src/blocks/popup-builder/settings.js:2002
 msgid "Show popup when an ad blocker is detected on the visitor's browser."
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2088
+#: src/blocks/popup-builder/settings.js:2092
 msgid "Custom Height"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2117
+#: src/blocks/popup-builder/settings.js:2121
 msgid "Content Position"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2182
-#: src/blocks/popup-builder/settings.js:2348
+#: src/blocks/popup-builder/settings.js:2186
+#: src/blocks/popup-builder/settings.js:2352
 msgid "Horizontal"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2231
-#: src/blocks/popup-builder/settings.js:2313
+#: src/blocks/popup-builder/settings.js:2235
+#: src/blocks/popup-builder/settings.js:2317
 msgid "Vertical"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2283
-#: src/blocks/popup-builder/settings.js:2642
+#: src/blocks/popup-builder/settings.js:2287
+#: src/blocks/popup-builder/settings.js:2646
 msgid "Choose Position"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2488
+#: src/blocks/popup-builder/settings.js:2492
 msgid "Overflow Visible"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2494
+#: src/blocks/popup-builder/settings.js:2498
 msgid "Container Overlay"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2557
+#: src/blocks/popup-builder/settings.js:2561
 msgid "Popup Background"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2607
+#: src/blocks/popup-builder/settings.js:2611
 msgid "Change Icon"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2645
+#: src/blocks/popup-builder/settings.js:2649
 msgid "Inside"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2652
+#: src/blocks/popup-builder/settings.js:2656
 msgid "Outside"
 msgstr ""
 
 #: build/blocks/popup-builder/index.js:1
-#: src/blocks/popup-builder/settings.js:2693
+#: src/blocks/popup-builder/settings.js:2697
 msgid "Horizontal Position"
 msgstr ""
 

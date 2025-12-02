@@ -4,7 +4,7 @@ Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.1
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.1.5
+Stable tag: 2.2.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -237,6 +237,17 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 == Screenshots ==
 
 == Changelog ==
+
+= PopupKit: 2.2.0 (2025-12-01) =
+* Added: More information in campaign details
+* Fixed: Display condition page rendering issue
+* Fixed: Empty referrer value in analytics page
+* Fixed: Font family not found by searching in typography control
+* Fixed: Editor toolbar button are hidden when third party plugin activated
+* Tweaked: Form block submit button animation
+* Improved: Optimized analytics page
+* Improved: SQL safety and REST API validation
+* Improved: Dashboard UI/UX
 
 = PopupKit: 2.1.5 (2025-10-13) =
 * Fixed: Heading block focused text background issue

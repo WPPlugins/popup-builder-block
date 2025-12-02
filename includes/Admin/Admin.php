@@ -52,7 +52,7 @@ class Admin {
 			esc_html__( 'Campaigns', 'popup-builder-block' ),
 			esc_html__( 'Campaigns', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#campaigns',
+			$this->menu_link_part . '&subpage=campaigns',
 		);
 
 		add_submenu_page(
@@ -60,7 +60,7 @@ class Admin {
 			esc_html__( 'Subscribers', 'popup-builder-block' ),
 			esc_html__( 'Subscribers', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#subscribers',
+			$this->menu_link_part . '&subpage=subscribers',
 		);
 
 		add_submenu_page(
@@ -68,7 +68,7 @@ class Admin {
 			esc_html__( 'Analytics', 'popup-builder-block' ),
 			esc_html__( 'Analytics', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#analytics',
+			$this->menu_link_part . '&subpage=analytics',
 		);
 
 		add_submenu_page(
@@ -76,7 +76,7 @@ class Admin {
 			esc_html__( 'Integrations', 'popup-builder-block' ),
 			esc_html__( 'Integrations', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#integrations'
+			$this->menu_link_part . '&subpage=integrations'
 		);
 
 		add_submenu_page(
@@ -84,7 +84,15 @@ class Admin {
 			esc_html__( 'Templates', 'popup-builder-block' ),
 			esc_html__( 'Templates', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#templates'
+			$this->menu_link_part . '&subpage=templates'
+		);
+
+		add_submenu_page(
+			$this->menu_slug,
+			esc_html__( 'A/B Testing', 'popup-builder-block' ),
+			esc_html__( 'A/B Testing', 'popup-builder-block' ),
+			'manage_options',
+			$this->menu_link_part . '&subpage=ab-testing'
 		);
 
 		add_submenu_page(
@@ -92,7 +100,7 @@ class Admin {
 			esc_html__( 'Settings', 'popup-builder-block' ),
 			esc_html__( 'Settings', 'popup-builder-block' ),
 			'manage_options',
-			$this->menu_link_part . '#settings'
+			$this->menu_link_part . '&subpage=settings'
 		);
 
 		remove_submenu_page( $this->menu_slug, $this->menu_slug );
@@ -218,6 +226,10 @@ class Admin {
 					);
 				}
 			}
+		}
+
+		if ( strpos( $hook, 'popupkit' ) === false ) {
+			return;
 		}
 	}
 }

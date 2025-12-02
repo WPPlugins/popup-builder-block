@@ -59,10 +59,13 @@ class PopupGenerator {
 			),
 		);
 
+		$abtest_posts = [];
+
 		$posts = get_posts( $args );
 		foreach ( $posts as $post ) {
 			// Check if the popup should be displayed.
 			$popup_conditions    = new PopupConditions( $post->ID, $current_post_id );
+			$post_meta = $popup_conditions->get_post_meta();
 			$display_conditions  = $popup_conditions->display_conditions();
 			$freequency_settings = $popup_conditions->freequency_settings();
 			$ip_blocking         = $popup_conditions->ip_blocking();
@@ -70,7 +73,7 @@ class PopupGenerator {
 			$is_scheduled          = $popup_conditions->scheduling();
 			$cookie_targeting      = $popup_conditions->cookie_targeting();
 			$adblock_detection      = $popup_conditions->adblock_detection();
-			
+
 			if (
 				! $display_conditions || 
 				! $freequency_settings || 
@@ -83,8 +86,22 @@ class PopupGenerator {
 				continue; // If any of the conditions are not met, skip to the next post.
 			}
 
+			$is_abtest_active = $popup_conditions->abtest_active();
+			if($is_abtest_active) {
+				if(!isset($abtest_posts[$post_meta['abTest']])) {
+					$abtest_posts[$post_meta['abTest']] = [];
+				}
+				$abtest_posts[$post_meta['abTest']][] = $post->ID;
+				continue;
+			}
+
 			// Outputs the popup iframe HTML.
 			echo self::iframe( $post->ID ); /* phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped */
+		}
+
+		$selected_from_abtest = apply_filters('pbb/abtest/selected', array(), $abtest_posts);
+		foreach($selected_from_abtest as $post_id) {
+			echo self::iframe( $post_id ); /* phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped */
 		}
 	}
 
@@ -98,6 +115,6 @@ class PopupGenerator {
 			'display:none;',
 		);
 
-		return $iframe; 
+		return $iframe;
 	}
 }
