@@ -173,6 +173,9 @@
     "activeCampaignAccount": {
       "type": "object"
     },
+    "activeCampaignList": {
+      "type": "object"
+    },
     "hubspotAccount": {
       "type": "object"
     },
@@ -207,13 +210,16 @@
     "mailchimpList": {
       "type": "object"
     },
-    "activeCampaignList": {
-      "type": "object"
-    },
     "hubspotList": {
       "type": "object"
     },
     "zapierList": {
+      "type": "object"
+    },
+    "klaviyoAccount": {
+      "type": "object"
+    },
+    "klaviyoList": {
       "type": "object"
     },
     "columnsGapDesktop": {

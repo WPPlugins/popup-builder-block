@@ -25,7 +25,7 @@ class FontFamilyGenerator{
         add_action( 'enqueue_block_assets', array($this, 'block_assets'), 10);
 
         add_action( 'admin_enqueue_scripts', array($this, 'load_editor_assets'));
-        add_action( 'wp_pbb_gathering_fonts', array($this, 'on_save_post'), 10, 3); 
+        add_action( 'popup_builder_block/gathering_fonts', array($this, 'on_save_post'), 10, 3); 
     }
 
     /**
@@ -199,7 +199,7 @@ class FontFamilyGenerator{
 
         // Trigger the existing action hook
         // We pass true for 'update' as this is likely happening after initial creation/load
-        do_action('wp_pbb_gathering_fonts', $post_id, $post, true);
+        do_action('popup_builder_block/gathering_fonts', $post_id, $post, true);
 
         wp_send_json_success(array('message' => 'Font gathering triggered successfully for post ' . $post_id));
         wp_die();
