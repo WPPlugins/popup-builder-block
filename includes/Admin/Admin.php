@@ -137,6 +137,7 @@ class Admin {
 					'has_pro'     => defined( 'POPUP_BUILDER_BLOCK_PRO_PLUGIN_VERSION' ),
 					'proLink'     => esc_url('https://wpmet.com/ftopro'),
 					'activeTheme' => wp_get_theme()->get( 'Name' ),
+					'hasMailPoet' => class_exists('MailPoet\API\API') ? true : false,
 					'hasWoocommerce' => class_exists( 'WooCommerce' ) ? true : false,
 					'hasEasyDigitalDownloads' => class_exists( 'Easy_Digital_Downloads' ) ? true : false,
 				)
@@ -229,6 +230,7 @@ class Admin {
 							'version'     => POPUP_BUILDER_BLOCK_PLUGIN_VERSION,
 							'pro_version' => defined('POPUP_BUILDER_BLOCK_PRO_PLUGIN_VERSION') ? POPUP_BUILDER_BLOCK_PRO_PLUGIN_VERSION : '1.0.0',
 							'nonce'      => wp_create_nonce('popupkit_nonce'),
+							'hasMailPoet' => class_exists('MailPoet\API\API') ? true : false,
 						)
 					);
 

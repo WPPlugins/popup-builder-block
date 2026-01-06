@@ -203,6 +203,12 @@
     "webhookAccount": {
       "type": "object"
     },
+    "getResponseAccount": {
+      "type": "object"
+    },
+    "getResponseList": {
+      "type": "object"
+    },
     "mailchimpDoubleOptin": {
       "type": "boolean",
       "default": false
@@ -216,7 +222,22 @@
     "zapierList": {
       "type": "object"
     },
+    "brevoAccount": {
+      "type": "object"
+    },
+    "brevoList": {
+      "type": "object"
+    },
+    "mailpoetAccount": {
+      "type": "object"
+    },
+    "mailpoetList": {
+      "type": "object"
+    },
     "klaviyoAccount": {
+      "type": "object"
+    },
+    "dripAccount": {
       "type": "object"
     },
     "klaviyoList": {

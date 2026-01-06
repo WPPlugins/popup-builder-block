@@ -4,7 +4,7 @@ Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.2
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -274,6 +274,12 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 == Screenshots ==
 
 == Changelog ==
+
+= PopupKit: 2.2.2 (2025-01-05) =
+* Fixed: Display condition repeater field rendering issue
+* Fixed: Dynamic open integration popup
+* Fixed: Subscriber user details title and settings description rendering issue
+* Improved: Geolocation validation
 
 = PopupKit: 2.2.1 (2025-12-17) =
 * Added: Translation support

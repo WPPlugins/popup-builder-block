@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('wp-api-fetch', 'wp-hooks'), 'version' => '153548a775c2c40e0596');
+<?php return array('dependencies' => array('wp-api-fetch', 'wp-hooks'), 'version' => '956fb3e1203e26eef205');

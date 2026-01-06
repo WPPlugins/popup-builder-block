@@ -119,6 +119,11 @@ class Subscribers extends Api {
 			'convertKit',
 			'webhook',
 			'klaviyo',
+			'getResponse',
+			'mailpoet',
+			'brevo',
+			'omnisend',
+			'drip',
 		];
 
 		// Loop through integrations and add to subscriber data if present
