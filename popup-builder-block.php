@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Plugin URI: https://wpmet.com/plugin/popupkit
  * Author: Wpmet
- * Version: 2.2.2
+ * Version: 2.2.3
  * Author URI: https://wpmet.com/
  * License: GPL-3.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ final class PopupBuilderBlock {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.2.2';
+	const VERSION = '2.2.3';
 
 	/**
 	 * \PopupKit class constructor.
@@ -67,7 +67,7 @@ final class PopupBuilderBlock {
 		add_action( 'plugins_loaded', array( $this, 'plugins_loaded' ) );
 
 		// Plugin unfiltered file support
-		add_action( 'init', array( $this, 'unfiltered_file' ) );
+		add_action( 'init', array( $this, 'process_libs' ) );
 	}
 
 	/**
@@ -196,17 +196,17 @@ final class PopupBuilderBlock {
 		new PopupBuilderBlock\Config\Init();
 		new PopupBuilderBlock\Hooks\Init();
 		new PopupBuilderBlock\Routes\Init();
-		new PopupBuilderBlock\Libs\Init();
 	}
 
 	/**
-	 * Unfiltered file support method.
+	 * Process libs method.
 	 *
 	 * @return void
 	 * @since 1.0.0
 	 */
-	public function unfiltered_file() {
+	public function process_libs() {
 		new PopupBuilderBlock\Libs\UnfilteredFileSupport();
+		new PopupBuilderBlock\Libs\UtilityPackages();
 	}
 }
 

@@ -17,6 +17,7 @@ class Cpt {
 	public function __construct() {
 		add_action( 'admin_init', array( $this, 'assign_capabilities' ) );
 		add_action( 'init', array( $this, 'popup_builder_cpt' ) );
+		add_filter( 'allowed_block_types_all', array( $this, 'allowed_blocks' ), 10, 2 );
 
 		// Force block editor for our CPT even with Classic Editor active
 		add_filter( 'use_block_editor_for_post_type', array( $this, 'force_block_editor_for_popup_cpt' ), 999, 2 );
@@ -79,6 +80,41 @@ class Cpt {
 		);
 
 		register_post_type( 'popupkit-campaigns', $args );
+	}
+
+	/**
+	 * Filters the allowed blocks in the block editor for the 'popupkit-campaigns' post type.
+	 *
+	 * @param array          $allowed_blocks   List of allowed block names.
+	 * @param WP_Editor_Context $editor_context The current editor context.
+	 * @return array Filtered list of allowed block names.
+	 */
+	public function allowed_blocks( $allowed_blocks, $editor_context ) {
+		if ( empty( $editor_context->post ) ) {
+			return $allowed_blocks;
+		}
+
+		if ( $editor_context->post->post_type !== 'popupkit-campaigns' ) {
+			return $allowed_blocks;
+		}
+
+		// Ensure $allowed_blocks is an array
+		if ( ! is_array( $allowed_blocks ) ) {
+			$allowed_blocks = \WP_Block_Type_Registry::get_instance()->get_all_registered();
+			$allowed_blocks = array_keys( $allowed_blocks ); // Convert to list of block names
+		}
+
+		$filtered = [];
+		foreach ( $allowed_blocks as $block ) {
+			if (
+				strpos( $block, 'core/' ) === 0 ||
+				strpos( $block, 'popup-builder-block/' ) === 0
+			) {
+				$filtered[] = $block;
+			}
+		}
+
+		return $filtered;
 	}
 
 	/**

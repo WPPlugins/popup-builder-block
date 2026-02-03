@@ -69,7 +69,16 @@ class PopupConditions {
 		return apply_filters( 'popup_builder_block/adblock/detection', true, $this->post_meta );
 	}
 
-	public function abtest_active() {
-		return apply_filters( 'popup_builder_block/abtest/active', false, $this->post_meta );
+	public function abtest_active( array &$abtest_posts ) {
+		$is_abtest_active = apply_filters( 'popup_builder_block/abtest/active', false, $this->post_meta );
+
+		if($is_abtest_active) {
+			if(!isset($abtest_posts[$this->post_meta['abTest']])) {
+				$abtest_posts[$this->post_meta['abTest']] = [];
+			}
+			$abtest_posts[$this->post_meta['abTest']][] = $this->popup_id;
+		}
+
+		return $is_abtest_active;
 	}
 }

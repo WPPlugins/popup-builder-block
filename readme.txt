@@ -4,7 +4,7 @@ Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.2
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 2.2.2
+Stable tag: 2.2.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -274,6 +274,13 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 == Screenshots ==
 
 == Changelog ==
+
+= PopupKit: 2.2.3 (2026-02-02) =
+* Added: View subscribers option in campaigns list
+* Added: Checkbox and radio field in form block
+* Fixed: Popup templates are showing unnecessary notification
+* Improved: Optimize popup asset loading for better performance
+* Improved: Security of getting subscribers data
 
 = PopupKit: 2.2.2 (2025-01-05) =
 * Fixed: Display condition repeater field rendering issue

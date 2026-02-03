@@ -240,6 +240,9 @@
     "dripAccount": {
       "type": "object"
     },
+    "slackAccount": {
+      "type": "object"
+    },
     "klaviyoList": {
       "type": "object"
     },
@@ -303,6 +306,9 @@
       "type": "string"
     },
     "fieldColor": {
+      "type": "string"
+    },
+    "fieldTypeColor": {
       "type": "string"
     },
     "fieldColorHover": {
@@ -448,6 +454,31 @@
       "type": "object"
     },
     "labelSpacingMobile": {
+      "type": "object"
+    },
+    "iconSpaceBetweenDesktop": {
+      "type": "object",
+      "default": {
+        "unit": "px",
+        "size": 5
+      }
+    },
+    "iconSpaceBetweenWideScreen": {
+      "type": "object"
+    },
+    "iconSpaceBetweenLaptop": {
+      "type": "object"
+    },
+    "iconSpaceBetweenTabletLandscape": {
+      "type": "object"
+    },
+    "iconSpaceBetweenTablet": {
+      "type": "object"
+    },
+    "iconSpaceBetweenMobileLandscape": {
+      "type": "object"
+    },
+    "iconSpaceBetweenMobile": {
       "type": "object"
     },
     "labelColor": {

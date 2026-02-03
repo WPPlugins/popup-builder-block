@@ -51,7 +51,19 @@ class Subscribers extends Api {
 					),
 					'order_by' => array(
 						'required' => false,
-						'sanitize_callback' => 'sanitize_text_field'
+						'sanitize_callback' => 'sanitize_text_field',
+						'validate_callback' => function($param, $request, $key) {
+							$allowed_orders = ['date', 'campaign_id', 'name'];
+							if (in_array($param, $allowed_orders, true)) {
+								return true;
+							}
+							return new \WP_Error(
+								'rest_invalid_param',
+								/* translators: %s: Field name */
+								sprintf(__('Invalid %s value. Allowed values are: %s.', 'popup-builder-block'), $key, implode(', ', $allowed_orders)),
+								['status' => 400]
+							);
+						},
 					),
 					'limit' => array(
 						'required' => false,
@@ -124,6 +136,7 @@ class Subscribers extends Api {
 			'brevo',
 			'omnisend',
 			'drip',
+			'slack',
 		];
 
 		// Loop through integrations and add to subscriber data if present
@@ -164,7 +177,7 @@ class Subscribers extends Api {
 		}
 
 		if ( isset( $param['order_by'] ) ) {
-			$order_by = $param['order_by'];
+			$order_by = $param['order_by'] . ' DESC';
 		}
 
 		$data = DataBase::getDB( "*", 'pbb_subscribers', $where, $limit, false, $order_by );
