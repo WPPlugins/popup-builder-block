@@ -2,9 +2,9 @@
 Contributors: Roxnor, Ataurr
 Tags: popup, popup builder, popup maker, Popup builder Blocks, exit popup,
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.10
+Stable tag: 2.3.11
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -26,13 +26,13 @@ PopupKit - a popup builder plugin that does not limit you to blending your popup
 
 Do all this from a blank canvas. Within PopupKit's canvas, you can use any Gutenberg blocks, such as a countdown timer block, dual button block, video block, etc. You can even proceed with no design hassles! **Just select a premade layout and insert it**, then make simple changes like text and color. Your **professionally designed popup campaign** is ready to go live.
 
-## Ultimate Design Freedom and + Smart Targeting & Display Conditions
+## Ultimate Design Freedom + Smart Targeting & Display Conditions
 
 Let’s see why the PopupKit is the best WordPress popup plugin for your WordPress website.
 
-## 📁Ready-made Event-Specific Popup Templates or Recipes
+### 📁Ready-made Event-Specific Popup Templates or Recipes
 
-The best part of PopupKit is its professionally designed popup templates for almost every campaign type. You just need to import a template, change some content, tweak a few settings, and popup is ready to launch, all within minutes. And, you’re free of any technical & coding skills.
+PopupKit offers professionally designed popup templates for every campaign type. Import a template, tweak the content and settings, and launch in minutes - no coding needed.
 
 Beyond classic popups, PopupKit offers [ready-made recipes](https://wpmet.com/plugin/popupkit/templates/?utm_source=org&utm_medium=readme) for:  
 
@@ -40,11 +40,11 @@ Beyond classic popups, PopupKit offers [ready-made recipes](https://wpmet.com/pl
 
 **🔸 [Exit Intent Popup](https://wpmet.com/doc/popupkit-exit-intent-popup/?utm_source=org&utm_medium=readme):** Show the popup just before visitors try to exit to display offers at the right moment.
 
-**🔸 Lead Generation Popup:** Collect emails & leads with opt-in popups in a single click.
+**🔸 Lead Generation Popup/ Subscriber Popups:** Collect emails & leads with opt-in popups in a single click.
 
 **🔸 [Lightbox Popups](https://wpmet.com/plugin/popupkit/lightbox-popup/?utm_source=org&utm_medium=readme):** Show lightbox popup to the users that look natural and doesn't interrupt the user experience. 
 
-**🔸 [Gamified Popups](https://wpmet.com/plugin/popupkit/gamification-popup/?utm_source=org&utm_medium=readme):** Create gamification or discount wheel to capture more leads.
+**🔸 [Gamified Popups](https://wpmet.com/plugin/popupkit/gamification-popup/?utm_source=org&utm_medium=readme):** Create gamification like gamified popups or discount wheel to capture more leads.
 
 **🔸 Countdown timer:** Add urgency to your offers with a ticking clock that drives faster decisions.
 
@@ -86,7 +86,7 @@ Segmenting popups for different audience groups enhance the personalization of y
 
 You can apply multiple include and exclude conditions for a popup on your entire website, specifically based on page, posts, archives, etc.
 
-### ⚒️ Leverage the Power of PopupKit Blocks
+### ⚒️ Use the Power of Popup Builder Blocks
 The effectiveness of a popup relies not only on timing and placement. Right engagement of the popup relies on the coherence & accuracy of your design. PopupKit becomes the right popup builder tool by providing dedicated elements like **Container, Form, Countdown Timer, Heading, Advanced Paragraph, Advanced Image, Icon, Button**, etc.
 
 ### 🎨 Showcase Visually Stunning Popups
@@ -99,7 +99,7 @@ Since we don't want to impose an interruption with a popup, then it needs to be 
 
 https://youtu.be/ji8gE8-gezw?si=7y1JCM_LtkxqgWf8
 
-Turn user engagement into conversions with [interactive gamified popups](https://wpmet.com/plugin/popupkit/gamification-popup/?utm_source=org&utm_medium=readme). PopupKit includes built-in gamification blocks like **Spin-to-Win, Try Your Luck**, etc. These popups not only grab attention but also encourage users to participate and win discounts or gifts. You can customize the prizes, winning chances, and design with mouse clicks and all without any coding. Perfect for growing your email list and sales in a fun, rewarding way.
+Turn user engagement into conversions with [interactive gamified popups](https://wpmet.com/plugin/popupkit/gamification-popup/?utm_source=org&utm_medium=readme). PopupKit includes built-in gamification blocks like **Spin-to-Win, Try Your Luck**, etc.To encourage users to participate and win discounts or gifts. You can customize the prizes, winning chances, and design with mouse clicks and all without any coding. Perfect for growing your email list and sales in a fun, rewarding way.
 
 Such animated revealing & closing effects encourage visitors to Interact with the popup.
 
@@ -111,7 +111,7 @@ With [PopupKit multi-step popup](https://wpmet.com/plugin/popupkit/multistep-pop
 
 ### 🛒 WooCommerce & Easy Digital Downloads (EDD) Popups
   
-Recover the sale before it's lost. PopupKit detects when a visitor is about to abandon their cart or checkout and immediately displays exit-intent popups with specific offers, cart reminders, or coupon codes for both [WooCommerce stores](https://wpmet.com/plugin/popupkit/woocommerce-popup/?utm_source=org&utm_medium=readme) and [Easy Digital Downloads sellers](https:wpmet.com/plugin/popupkit/edd-targeting/?utm_source=org&utm_medium=readme).
+Recover the sale before it's lost. PopupKit detects when a visitor is about to abandon their cart or checkout and immediately displays exit-intent popups with specific offers, cart reminders, or coupon codes for both [WooCommerce stores](https://wpmet.com/plugin/popupkit/woocommerce-popup/?utm_source=org&utm_medium=readme) and [Easy Digital Downloads sellers](https://wpmet.com/plugin/popupkit/edd-targeting/?utm_source=org&utm_medium=readme).
 
 Customize triggers based on cart value, product category, download history, or user behavior. Whether you sell physical products or digital downloads, smartly reduce abandonment and convert browsers into buyers with WooCommerce popups or EDD popups.
 
@@ -119,12 +119,13 @@ Customize triggers based on cart value, product category, download history, or u
 ### 🛠️ [Easy Drag-and-drop Editor Popup Builder](https://wpmet.com/plugin/popupkit/drag-and-drop-popup/?utm_source=org&utm_medium=readme)
 Want to create a popup campaign from scratch? PopupKit welcomes you with a builder interface you are already familiar with. Easily drag & drop an element into the editor area. All campaign settings like triggers, animations, display rules, frequency, and geolocation targeting are neatly placed in the right sidebar.
 
-### ⏰Countdown Timer
-Get the easiest way to create FOMO among visitors while displaying popups. PopupKit has a countdown timer block to help you showcase limited-time discount popups. Apply countdown timer styles like **Circle, Box, Flip, Linear, Crest,** etc. Once the countdown reaches zero, display a custom expiry message to inform your visitors.
+### ⏰Countdown Popup
+Create FOMO with limited-time discount popups using PopupKit's countdown timer block. Apply styles like Circle, Box, Flip, Linear, Crest and show a custom expiry message at zero.
+
 
 ### ⏩ Set Popup campaign Frequency
 
-PopupKit allows to specify exactly who sees your popups and how often they appear. For better personalization, you can choose to target New visitors, Returning visitors, or Everyone and define display frequency options like **Once per day, Every visit, Every session, Once every few days, or even once every few visits**. For example, set a popup exclusively for new visitors, inviting them to subscribe to your newsletter or sign up for a premium package.
+PopupKit allows to specify exactly who sees your popups and how often they appear. Target New, Returning, or All visitors and set display frequency: Once per day, Every visit, Every session, Once every few days, or every few visits. Perfect for new-visitor newsletter signups or premium package offers.
 
 
 ### 📊 Popup Campaign Analytics
@@ -156,11 +157,11 @@ Use PopupKit's intuitive calendar interface to [schedule multiple campaigns](htt
 
 https://youtu.be/mctw35P0r6M?si=Q5gor-CHF0KcH6MZ
 
-PopupKit supports an [A/B testing feature](https://wpmet.com/doc/popupkit-ab-testing/?utm_source=org&utm_medium=readme) to make data-driven decisions that optimize conversion rates and user experience. You can easily compare multiple popup designs to automatically determine the highest-converting variant. With real-time performance tracking, it ensures you’re always using the most effective design to engage visitors and drive results.
+PopupKit supports an [A/B testing for popups feature](https://wpmet.com/doc/popupkit-ab-testing/?utm_source=org&utm_medium=readme) to make data-driven decisions that optimize conversion rates and user experience. You can easily compare multiple popup designs to automatically determine the highest-converting variant. With real-time performance tracking, it ensures you’re always using the most effective design to engage visitors and drive results.
 
-### 📵 Control Popup Visibility by Device
+### 📵 Mobile Popup & Visibility Controls
 
-PopupKit simplifies popoup display to the right audience even more by allowing you to create a campaign based on device type. Whether you want a campaign to appear only on mobile, desktop, or tablet, just select your preferred option; no extra steps or hassle required.
+PopupKit simplifies popup display to the right audience even more by allowing you to create a campaign based on device type. Whether you want a campaign to appear only on mobile, desktop, or tablet, just select your preferred option; no extra steps or hassle required.
 
 ### 🍪 Cookie-Based Targeting
 
@@ -179,11 +180,11 @@ One of the best things about the PopupKit plugin for popups is that you can add 
 
 ### 🔗 PopupKit API Integrations
 
-**[Pabbly Integration](https://wpmet.com/doc/popupkit-pabbly-integration/?utm_source=org&utm_medium=readme):** Connect lets you automatically push popup‑captured leads into any of your connected services, creating hands‑off lead flows.
+**[Pabbly Integration](https://wpmet.com/doc/popupkit-pabbly-integration/?utm_source=org&utm_medium=readme):** Auto-push popup leads to connected services.
 
 **[ActiveCampaign Integration](https://wpmet.com/doc/popupkit-activecampaign-integration/?utm_source=org&utm_medium=readme)**: Sign-ups from popups feed directly into your ActiveCampaign email lists and automation workflows.
 
-**[Webhook Integration](https://wpmet.com/doc/popupkit-webhook-integration/?utm_source=org&utm_medium=readme):** Instantly sends form‑submit data to external apps in real‑time, enabling custom automation beyond built‑in connectors.
+**[Webhook Integration](https://wpmet.com/doc/popupkit-webhook-integration/?utm_source=org&utm_medium=readme):** Instantly sends form‑submit data to external apps in real‑time.
 
 **[ConvertKit Integration](https://wpmet.com/doc/popupkit-convertkit-integration/?utm_source=org&utm_medium=readme):** Ensures new subscribers from popups are added to your ConvertKit audience for easy email marketing and tagging.
 
@@ -195,7 +196,7 @@ One of the best things about the PopupKit plugin for popups is that you can add 
 
 **[Mailchimp Integration](https://wpmet.com/doc/popupkit-mailchimp-integration/?utm_source=org&utm_medium=readme):** Captured emails flow straight into Mailchimp lists so you can immediately start automated welcome emails or marketing campaigns.
 
-**[Slack Integration]:** Seamlessly connect PopupKit with Slack to instantly ping your team with real-time notifications the moment a visitor converts.
+**[Slack Integration](https://wpmet.com/doc/popupkit-slack-integration/?utm_source=org&utm_medium=readme):** Seamlessly connect PopupKit with Slack to instantly ping your team with real-time notifications the moment a visitor converts.
 
 **[Google Sheet Integration](https://wpmet.com/doc/popupkit-google-sheet-integration/?utm_source=org&utm_medium=readme):** Captured emails flow straight into Mailchimp lists so you can immediately start automated welcome emails.
 
@@ -239,13 +240,8 @@ PopupKit is brought to you by Wpmet, a name trusted by 10,00,000+ satisfied user
 
 ### 👨‍💻 DOCUMENTATION AND SUPPORT
 
-✅ [Contact Our Support](https://wpmet.com/support-ticket-form/)
-
-🌐 [Join Our Facebook Community](https://www.facebook.com/groups/wpmet/)
-
-🟢 [Check Documentation](https://wpmet.com/doc/)
-
-💹 [Browse Changelogs](https://wpmet.com/plugin/popup-builder-block/roadmaps/#updates)
+\✅ [Support](https://wpmet.com/support-ticket-form/) | 🌐 [Facebook](https://www.facebook.com/groups/wpmet/) | 🟢 [Docs](https://wpmet.com/doc/) | 💹 [Changelog](https://wpmet.com/plugin/popup-builder-block/roadmaps/#updates) | 🧲 [YouTube](https://www.youtube.com/c/Wpmet/videos)
+\⭐ [Rate PopupKit on WordPress](https://wordpress.org/support/plugin/popup-builder-block/reviews/#new-post)
 
 ### 💝 Love PopupKit?
 
@@ -284,7 +280,7 @@ Visit [Wpmet](https://wpmet.com/?utm_source=org&utm_medium=readme) to learn more
 
 **OR**
 
-**Step 1:** Download the Poup Builder Block WordPress plugin.
+**Step 1:** Download the Popup Builder Block WordPress plugin.
 
 **Step 2:** Go to Plugin > Add New > Upload Plugin and upload the plugin file.
 
@@ -320,7 +316,7 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 7. Slide-in popups to capture leads.
 8. Full-Screen popups for your biggest announcements.
 9. Use floating bar popups to stay top-of-the-mind.
-10. Multi-step poups with readymade templates.
+10. Multi-step popups with readymade templates.
 11. Create instant urgency with countdown popups.
 12. Use custom-select popups or a selector click trigger for instant conversions.
 13. Dedicated WooCommerce Popups for e-Commerce sites.
@@ -337,10 +333,17 @@ Yes, it is fully responsive for all devices and tested for cross-browser compati
 PopupKit integrates with the following 3rd party services. Please review each service's terms before use:
 
 * Google Fonts – used to load the fonts chosen in typography settings. [Terms of Service](https://developers.google.com/terms) | [Privacy Policy](https://policies.google.com/privacy)
-* PopupKit (by Wpmet) – used for the template library, newsletter subscription, deactivation feedback, Google Fonts list, and dashboard stories and notices. [Privacy Policy](https://wpmet.com/privacy-policy/)
+* PopupKit (by Wpmet) – used for the template library, newsletter subscription, deactivation feedback, Google Fonts list, and dashboard stories and notices. [Terms of Service](https://wpmet.com/terms-of-service) | [Privacy Policy](https://wpmet.com/privacy-policy)
 
 
 == Changelog ==
+
+= PopupKit: 2.3.11 (2026-11-24) =
+* Added: Filters that validate the Phone field and adjust the form data before it is sent
+* Fixed: An optional Phone field left empty no longer blocks the form with "Please enter a valid phone number"
+* Fixed: A failed popup view log request, such as a rate-limited one, no longer shows an uncaught error in the browser console
+* Fixed: On cached pages older than about a day, logged-out visitors got "Cookie check failed" when submitting a form, and popup views and conversions were not counted
+* Removed: Unused helper functions from the Utils class, reducing the plugin size by about 7 KB
 
 = PopupKit: 2.3.10 (2026-11-09) =
 * Added: Filter that lets check a form submission before it is stored
